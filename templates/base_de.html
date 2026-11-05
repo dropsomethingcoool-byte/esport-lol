@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>__META_TITLE__</title>
+  <meta name="description" content="__META_DESC__">
+  <link rel="canonical" href="__CANONICAL__">
+  __HREFLANG__
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="esport-lol">
+  <meta property="og:locale" content="de_DE">
+  <meta property="og:title" content="__META_TITLE__">
+  <meta property="og:description" content="__META_DESC__">
+  <meta property="og:url" content="__CANONICAL__">
+  <meta property="og:image" content="__OG_IMAGE__">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="__META_TITLE__">
+  <meta name="twitter:description" content="__META_DESC__">
+  <meta name="twitter:image" content="__OG_IMAGE__">
+  <link rel="icon" type="image/svg+xml" href="/assets/img/favicon.svg">
+  <link rel="shortcut icon" href="/favicon.ico">
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/img/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/assets/img/favicon-16.png">
+  <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+  <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/cY9AfjOCX1hbuyalUrK4397yjA.woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/css/fonts.css">
+  <link rel="stylesheet" href="/assets/css/style.css">
+  __JSONLD__
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="/de/" class="brand">
+        <img class="brand-mark" src="/assets/img/logo.webp" width="40" height="41" alt="esport-lol.com">
+        <span class="brand-text">
+          <span class="brand-name">esport<span class="accent">-</span>lol</span>
+          <span class="tagline">Worlds Live · League of Legends</span>
+        </span>
+      </a>
+      <button class="nav-toggle" aria-label="Menü öffnen" aria-expanded="false">☰</button>
+      <nav class="site-nav" aria-label="Hauptnavigation">__NAV__</nav>
+      <div class="cta-affiliate header-cta">
+        <a class="cta-btn" href="/de/wetten-auf-lol/" data-go="L2RlL2dvLw==" rel="nofollow sponsored noopener" target="_blank">Wetten <span class="cta-arrow">→</span></a>
+      </div>
+      <div class="lang-switch">
+        <a href="/" hreflang="fr" lang="fr" aria-label="Français" title="Français">🇫🇷</a>
+      </div>
+    </div>
+    <div id="otp-banner" class="live-banner" hidden>
+      <span class="live-banner-dot" aria-hidden="true"></span>
+      <span id="otp-banner-sub" class="live-banner-text"></span>
+      <a id="otp-banner-cta" class="live-banner-cta" href="/de/">▶ Live ansehen</a>
+    </div>
+  </header>
+
+  __MAIN__
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="/de/" class="brand">
+            <img class="brand-mark" src="/assets/img/logo.webp" width="34" height="35" alt="esport-lol.com">
+            <span class="brand-text">
+              <span class="brand-name">esport<span class="accent">-</span>lol</span>
+              <span class="tagline">Worlds Live · League of Legends</span>
+            </span>
+          </a>
+          <p>Der Live-Begleiter zu den League of Legends Worlds: Spielplan, Ergebnisse, Tabelle und Teams der Weltmeisterschaft.</p>
+        </div>
+        __FOOTER__
+      </div>
+      <div class="footer-bottom">
+        <span>© <span id="year"></span> esport-lol.com — League of Legends Worlds Live.</span>
+        <span><a href="/de/datenschutz/">Datenschutz</a> · <a href="/de/kontakt/">Kontakt</a> · <a href="/de/ueber-uns/">Über uns</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="cta-affiliate cta-sticky">
+    <button class="cta-sticky-close" type="button" aria-label="Schließen">×</button>
+    <div class="cta-sticky-text">
+      <span class="cta-sticky-title">Auf die Worlds LoL 2026 wetten</span>
+      <span class="cta-sticky-sub">E-Sport-Wetten · Live-Quoten · SCORED</span>
+    </div>
+    <a class="cta-btn" href="/de/wetten-auf-lol/" data-go="L2RlL2dvLw==" rel="nofollow sponsored noopener" target="_blank">Wetten <span class="cta-arrow">→</span></a>
+  </div>
+
+  <script src="/assets/js/live.js" defer></script>
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    (function(){
+      var t = document.querySelector('.nav-toggle');
+      var n = document.querySelector('.site-nav');
+      if (t && n) {
+        t.addEventListener('click', function(){
+          var open = n.classList.toggle('open');
+          t.setAttribute('aria-expanded', open ? 'true' : 'false');
+        });
+      }
+      // CTA sticky repliable (réapparaît à la prochaine visite)
+      var sc = document.querySelector('.cta-sticky');
+      if (sc) {
+        var scBtn = sc.querySelector('.cta-sticky-close');
+        if (scBtn) scBtn.addEventListener('click', function(){
+          sc.style.display = 'none';
+          document.body.classList.add('cta-closed');
+          try { sessionStorage.setItem('cta_sticky_closed', '1'); } catch (e) {}
+        });
+        try { if (sessionStorage.getItem('cta_sticky_closed') === '1') { sc.style.display = 'none'; document.body.classList.add('cta-closed'); } } catch (e) {}
+      }
+      // Révélation au scroll (éditorial, discret)
+      var els = document.querySelectorAll('.reveal');
+      if ('IntersectionObserver' in window) {
+        var io = new IntersectionObserver(function(entries){
+          entries.forEach(function(e){
+            if (e.isIntersecting) { e.target.classList.add('is-visible'); io.unobserve(e.target); }
+          });
+        }, { threshold: 0.12 });
+        els.forEach(function(el){ io.observe(el); });
+      } else {
+        els.forEach(function(el){ el.classList.add('is-visible'); });
+      }
+    })();
+  </script>
+  <script>
+    // Obfuscation des liens affiliés : restaure le href réel depuis data-go (base64).
+    (function () {
+      var links = document.querySelectorAll('a[data-go]');
+      for (var i = 0; i < links.length; i++) {
+        (function (a) {
+          try {
+            a.setAttribute('href', atob(a.getAttribute('data-go')));
+          } catch (e) { /* garde le fallback (/de/wetten-auf-lol/) */ }
+        })(links[i]);
+      }
+    })();
+  </script>
+
+  <!-- Pop-up flash : auf das Spiel der Karmine Corp wetten (erscheint, solange das Spiel ansteht/läuft, nur einmal) -->
+  <div id="kc-flash" class="kc-flash-overlay" hidden>
+    <div class="kc-flash-modal" role="dialog" aria-modal="true" aria-label="Auf das Spiel der Karmine Corp wetten">
+      <button class="kc-flash-close" type="button" aria-label="Schließen">×</button>
+      <span class="kc-flash-eyebrow" id="kc-flash-eyebrow"><span class="kc-flash-dot"></span> Nächstes Spiel der KC</span>
+      <div class="kc-flash-vs">
+        <div class="kc-flash-team">
+          <img class="kc-flash-logo" id="kc-flash-logo-a" src="/assets/img/teams/kc.webp" alt="" loading="eager">
+          <div class="kc-flash-code" id="kc-flash-code-a">KC</div>
+        </div>
+        <div class="kc-flash-vs-badge">VS</div>
+        <div class="kc-flash-team">
+          <img class="kc-flash-logo" id="kc-flash-logo-b" src="/assets/img/teams/kc.webp" alt="Karmine Corp" loading="eager">
+          <div class="kc-flash-code" id="kc-flash-code-b">KC</div>
+        </div>
+      </div>
+      <div class="kc-flash-count" id="kc-flash-count">—</div>
+      <a class="kc-flash-cta" href="/de/go/" rel="nofollow sponsored noopener" target="_blank">Auf das Spiel wetten →</a>
+      <p class="kc-flash-disclosure">18+ · Glücksspiel kann süchtig machen · Affiliate-Link.</p>
+    </div>
+  </div>
+  <script>
+    (function () {
+      fetch('/live.json', { cache: 'no-store' })
+        .then(function (r) { return r.json(); })
+        .then(function (d) {
+          var kc = null;
+          (d.stages || []).forEach(function (st) {
+            (st.matches || []).forEach(function (m) {
+              var hasKC = (m.teams || []).some(function (t) { return t.code === 'KC'; });
+              if (hasKC && (m.state === 'unstarted' || m.state === 'inProgress')) kc = m;
+            });
+          });
+          if (!kc) return;
+          var key = 'kc_flash_de_' + (kc.id || 'x');
+          try { if (localStorage.getItem(key) === '1') return; } catch (e) {}
+          var el = document.getElementById('kc-flash');
+          if (!el) return;
+
+          var teams = kc.teams || [];
+          var kcTeam = teams.filter(function (t) { return t.code === 'KC'; })[0];
+          var opp = teams.filter(function (t) { return t.code !== 'KC'; })[0];
+
+          function setTeam(id, code, name, img) {
+            var logo = document.getElementById('kc-flash-logo-' + id);
+            var codeEl = document.getElementById('kc-flash-code-' + id);
+            if (codeEl) codeEl.textContent = code || '';
+            if (logo) {
+              logo.alt = name || code || '';
+              logo.onerror = function () {
+                if (img) { logo.onerror = null; logo.src = img.replace(/^http:/, 'https:'); }
+              };
+              logo.src = '/assets/img/teams/' + (code || '').toLowerCase() + '.webp';
+            }
+          }
+          if (opp) setTeam('a', opp.code, opp.name, opp.image);
+          if (kcTeam) setTeam('b', kcTeam.code, kcTeam.name, kcTeam.image);
+
+          var eyebrow = document.getElementById('kc-flash-eyebrow');
+          var count = document.getElementById('kc-flash-count');
+
+          function fmtDay(iso) {
+            try {
+              return new Intl.DateTimeFormat('de-DE', { weekday: 'long', day: 'numeric', month: 'long' }).format(new Date(iso));
+            } catch (e) { return ''; }
+          }
+
+          function render() {
+            if (kc.state === 'inProgress') {
+              if (eyebrow) eyebrow.innerHTML = '<span class="kc-flash-dot kc-flash-dot-live"></span> LIVE';
+              if (count) count.textContent = 'Das Spiel läuft — jetzt wetten.';
+              return;
+            }
+            var start = kc.startTime ? new Date(kc.startTime).getTime() : 0;
+            var diff = start - Date.now();
+            if (eyebrow && kc.startTime) {
+              var sameDay = new Date(kc.startTime).toDateString() === new Date().toDateString();
+              eyebrow.innerHTML = '<span class="kc-flash-dot"></span> ' + (sameDay ? 'KC spielt heute' : 'KC spielt am ' + fmtDay(kc.startTime));
+            }
+            if (diff <= 0) {
+              if (count) count.textContent = 'Anpfiff steht bevor — jetzt wetten.';
+              return;
+            }
+            var h = Math.floor(diff / 3600000);
+            var m = Math.floor((diff % 3600000) / 60000);
+            var s = Math.floor((diff % 60000) / 1000);
+            if (count) count.textContent = '⏱ Anpfiff in ' + (h > 0 ? h + 'h ' : '') + m + 'min ' + s + 's';
+          }
+          render();
+          var timer = setInterval(render, 1000);
+
+          setTimeout(function () {
+            el.hidden = false;
+          }, 1200);
+
+          function dismiss() {
+            el.hidden = true;
+            if (timer) clearInterval(timer);
+            try { localStorage.setItem(key, '1'); } catch (e) {}
+          }
+          var c = el.querySelector('.kc-flash-close');
+          if (c) c.addEventListener('click', dismiss);
+          el.addEventListener('click', function (e) { if (e.target === el) dismiss(); });
+          document.addEventListener('keydown', function (e) { if (e.key === 'Escape') dismiss(); });
+        })
+        .catch(function () { /* silencieux */ });
+    })();
+  </script>
+</body>
+</html>

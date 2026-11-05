@@ -6,6 +6,7 @@
   <title>__META_TITLE__</title>
   <meta name="description" content="__META_DESC__">
   <link rel="canonical" href="__CANONICAL__">
+  __HREFLANG__
   <meta name="robots" content="index, follow, max-image-preview:large">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="esport-lol">
@@ -25,38 +26,9 @@
   <link rel="icon" type="image/png" sizes="32x32" href="/assets/img/favicon-32.png">
   <link rel="icon" type="image/png" sizes="16x16" href="/assets/img/favicon-16.png">
   <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300..800;1,6..72,300..800&family=Archivo:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/cY9AfjOCX1hbuyalUrK4397yjA.woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/css/fonts.css">
   <link rel="stylesheet" href="/assets/css/style.css">
-  <script>
-    /* Règle de portail — masque les CTA affiliés uniquement pour « Paris + desktop ».
-       Mobile : CTA toujours visibles. Desktop : géolocalisation IP (cache localStorage). */
-    (function () {
-      function isMobile() {
-        return /Mobi|Android|iPhone|iPad|iPod|webOS|BlackBerry|IEMobile|Opera Mini/i.test(navigator.userAgent);
-      }
-      try {
-        if (isMobile()) return;
-        var cached = null;
-        try { cached = localStorage.getItem('cta_blocked'); } catch (e) {}
-        if (cached === '1') { document.documentElement.classList.add('cta-blocked'); return; }
-        if (cached === '0') return;
-        fetch('/geo.php', { cache: 'no-store' })
-          .then(function (r) { return r.json(); })
-          .then(function (g) {
-            var city = (g && g.city) ? String(g.city).toLowerCase() : '';
-            var region = (g && g.region) ? String(g.region).toLowerCase() : '';
-            var isParis = city === 'paris'
-              || region.indexOf('île-de-france') >= 0
-              || region.indexOf('ile-de-france') >= 0;
-            try { localStorage.setItem('cta_blocked', isParis ? '1' : '0'); } catch (e) {}
-            if (isParis) document.documentElement.classList.add('cta-blocked');
-          })
-          .catch(function () { /* échec géoloc : on laisse les CTA visibles */ });
-      } catch (e) {}
-    })();
-  </script>
   __JSONLD__
 </head>
 <body>
@@ -73,6 +45,9 @@
       <nav class="site-nav" aria-label="Navigation principale">__NAV__</nav>
       <div class="cta-affiliate header-cta">
         <a class="cta-btn" href="/parier-worlds-lol/" data-go="L2dvL2xvbA==" rel="nofollow sponsored noopener" target="_blank">Parier <span class="cta-arrow">→</span></a>
+      </div>
+      <div class="lang-switch">
+        <a href="/de/" hreflang="de" lang="de" aria-label="Deutsch" title="Deutsch">🇩🇪</a>
       </div>
     </div>
     <div id="otp-banner" class="live-banner" hidden>
@@ -107,6 +82,7 @@
   </footer>
 
   <div class="cta-affiliate cta-sticky">
+    <button class="cta-sticky-close" type="button" aria-label="Fermer">×</button>
     <div class="cta-sticky-text">
       <span class="cta-sticky-title">Parier sur les Worlds LoL 2026</span>
       <span class="cta-sticky-sub">Bonus de dépôt 75&nbsp;% jusqu'à 500&nbsp;€ · BetNinja</span>
@@ -125,6 +101,17 @@
           var open = n.classList.toggle('open');
           t.setAttribute('aria-expanded', open ? 'true' : 'false');
         });
+      }
+      // CTA sticky repliable (réapparaît à la prochaine visite)
+      var sc = document.querySelector('.cta-sticky');
+      if (sc) {
+        var scBtn = sc.querySelector('.cta-sticky-close');
+        if (scBtn) scBtn.addEventListener('click', function(){
+          sc.style.display = 'none';
+          document.body.classList.add('cta-closed');
+          try { sessionStorage.setItem('cta_sticky_closed', '1'); } catch (e) {}
+        });
+        try { if (sessionStorage.getItem('cta_sticky_closed') === '1') { sc.style.display = 'none'; document.body.classList.add('cta-closed'); } } catch (e) {}
       }
       // Révélation au scroll (éditorial, discret)
       var els = document.querySelectorAll('.reveal');
@@ -151,6 +138,115 @@
           } catch (e) { /* garde le fallback (/parier-worlds-lol/) */ }
         })(links[i]);
       }
+    })();
+  </script>
+
+  <!-- Pop-up flash : parier sur le match de la KC (s'affiche tant que le match est à venir/en cours, une seule fois) -->
+  <div id="kc-flash" class="kc-flash-overlay" hidden>
+    <div class="kc-flash-modal" role="dialog" aria-modal="true" aria-label="Parier sur le match de la Karmine Corp">
+      <button class="kc-flash-close" type="button" aria-label="Fermer">×</button>
+      <span class="kc-flash-eyebrow" id="kc-flash-eyebrow"><span class="kc-flash-dot"></span> Prochain match de la KC</span>
+      <div class="kc-flash-vs">
+        <div class="kc-flash-team">
+          <img class="kc-flash-logo" id="kc-flash-logo-a" src="/assets/img/teams/cfo.webp" alt="" loading="eager">
+          <div class="kc-flash-code" id="kc-flash-code-a">CFO</div>
+        </div>
+        <div class="kc-flash-vs-badge">VS</div>
+        <div class="kc-flash-team">
+          <img class="kc-flash-logo" id="kc-flash-logo-b" src="/assets/img/teams/kc.webp" alt="Karmine Corp" loading="eager">
+          <div class="kc-flash-code" id="kc-flash-code-b">KC</div>
+        </div>
+      </div>
+      <div class="kc-flash-count" id="kc-flash-count">—</div>
+      <a class="kc-flash-cta" href="/go/lol" rel="nofollow sponsored noopener" target="_blank">Parier sur le match →</a>
+      <p class="kc-flash-disclosure">18+ · Jouer comporte des risques · Lien partenaire.</p>
+    </div>
+  </div>
+  <script>
+    (function () {
+      fetch('/live.json', { cache: 'no-store' })
+        .then(function (r) { return r.json(); })
+        .then(function (d) {
+          var kc = null;
+          (d.stages || []).forEach(function (st) {
+            (st.matches || []).forEach(function (m) {
+              var hasKC = (m.teams || []).some(function (t) { return t.code === 'KC'; });
+              if (hasKC && (m.state === 'unstarted' || m.state === 'inProgress')) kc = m;
+            });
+          });
+          if (!kc) return;
+          var key = 'kc_flash_' + (kc.id || 'x');
+          try { if (localStorage.getItem(key) === '1') return; } catch (e) {}
+          var el = document.getElementById('kc-flash');
+          if (!el) return;
+
+          var teams = kc.teams || [];
+          var kcTeam = teams.filter(function (t) { return t.code === 'KC'; })[0];
+          var opp = teams.filter(function (t) { return t.code !== 'KC'; })[0];
+
+          function setTeam(id, code, name, img) {
+            var logo = document.getElementById('kc-flash-logo-' + id);
+            var codeEl = document.getElementById('kc-flash-code-' + id);
+            if (codeEl) codeEl.textContent = code || '';
+            if (logo) {
+              logo.alt = name || code || '';
+              logo.onerror = function () {
+                if (img) { logo.onerror = null; logo.src = img.replace(/^http:/, 'https:'); }
+              };
+              logo.src = '/assets/img/teams/' + (code || '').toLowerCase() + '.webp';
+            }
+          }
+          if (opp) setTeam('a', opp.code, opp.name, opp.image);
+          if (kcTeam) setTeam('b', kcTeam.code, kcTeam.name, kcTeam.image);
+
+          var eyebrow = document.getElementById('kc-flash-eyebrow');
+          var count = document.getElementById('kc-flash-count');
+
+          function fmtDay(iso) {
+            try {
+              return new Intl.DateTimeFormat('fr-FR', { weekday: 'long', day: 'numeric', month: 'long' }).format(new Date(iso));
+            } catch (e) { return ''; }
+          }
+
+          function render() {
+            if (kc.state === 'inProgress') {
+              if (eyebrow) eyebrow.innerHTML = '<span class="kc-flash-dot kc-flash-dot-live"></span> EN DIRECT';
+              if (count) count.textContent = 'La partie est lancée — pariez maintenant.';
+              return;
+            }
+            var start = kc.startTime ? new Date(kc.startTime).getTime() : 0;
+            var diff = start - Date.now();
+            if (eyebrow && kc.startTime) {
+              var sameDay = new Date(kc.startTime).toDateString() === new Date().toDateString();
+              eyebrow.innerHTML = '<span class="kc-flash-dot"></span> ' + (sameDay ? 'KC joue ce soir' : 'KC joue le ' + fmtDay(kc.startTime));
+            }
+            if (diff <= 0) {
+              if (count) count.textContent = 'Coup d\u2019envoi imminent \u2014 pariez maintenant.';
+              return;
+            }
+            var h = Math.floor(diff / 3600000);
+            var m = Math.floor((diff % 3600000) / 60000);
+            var s = Math.floor((diff % 60000) / 1000);
+            if (count) count.textContent = '⏱ Coup d\u2019envoi dans ' + (h > 0 ? h + 'h ' : '') + m + 'min ' + s + 's';
+          }
+          render();
+          var timer = setInterval(render, 1000);
+
+          setTimeout(function () {
+            el.hidden = false;
+          }, 1200);
+
+          function dismiss() {
+            el.hidden = true;
+            if (timer) clearInterval(timer);
+            try { localStorage.setItem(key, '1'); } catch (e) {}
+          }
+          var c = el.querySelector('.kc-flash-close');
+          if (c) c.addEventListener('click', dismiss);
+          el.addEventListener('click', function (e) { if (e.target === el) dismiss(); });
+          document.addEventListener('keydown', function (e) { if (e.key === 'Escape') dismiss(); });
+        })
+        .catch(function () { /* silencieux */ });
     })();
   </script>
 </body>
