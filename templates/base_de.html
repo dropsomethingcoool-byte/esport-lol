@@ -145,7 +145,7 @@
   <div id="kc-flash" class="kc-flash-overlay" hidden>
     <div class="kc-flash-modal" role="dialog" aria-modal="true" aria-label="Auf das Spiel der Karmine Corp wetten">
       <button class="kc-flash-close" type="button" aria-label="Schließen">×</button>
-      <span class="kc-flash-eyebrow" id="kc-flash-eyebrow"><span class="kc-flash-dot"></span> Nächstes Spiel der KC</span>
+      <span class="kc-flash-eyebrow" id="kc-flash-eyebrow"><span class="kc-flash-dot"></span> Nächstes Top-Spiel</span>
       <div class="kc-flash-vs">
         <div class="kc-flash-team">
           <img class="kc-flash-logo" id="kc-flash-logo-a" src="/assets/img/teams/kc.webp" alt="" loading="eager">
@@ -167,22 +167,28 @@
       fetch('/live.json', { cache: 'no-store' })
         .then(function (r) { return r.json(); })
         .then(function (d) {
-          var kc = null;
+          var match = null;
           (d.stages || []).forEach(function (st) {
+            if (st.slug !== 'knockouts') return;
             (st.matches || []).forEach(function (m) {
-              var hasKC = (m.teams || []).some(function (t) { return t.code === 'KC'; });
-              if (hasKC && (m.state === 'unstarted' || m.state === 'inProgress')) kc = m;
+              var codes = (m.teams || []).map(function (t) { return t.code; });
+              var real = codes.length === 2 && codes.every(function (c) { return c && c !== 'TBD'; });
+              if (!real || (m.state !== 'unstarted' && m.state !== 'inProgress')) return;
+              if (m.state === 'inProgress') { match = m; return; }
+              if (!match) match = m;
             });
           });
-          if (!kc) return;
-          var key = 'kc_flash_de_' + (kc.id || 'x');
-          try { if (localStorage.getItem(key) === '1') return; } catch (e) {}
+          if (!match) return;
+          var live = match.state === 'inProgress';
+          var sameDay = match.startTime ? (new Date(match.startTime).toDateString() === new Date().toDateString()) : false;
+          var reengage = live || sameDay;
+          var key = 'match_flash_de_' + (match.id || 'x') + (reengage ? '_live' : '');
+          var store = reengage ? sessionStorage : localStorage;
+          try { if (store.getItem(key) === '1') return; } catch (e) {}
           var el = document.getElementById('kc-flash');
           if (!el) return;
 
-          var teams = kc.teams || [];
-          var kcTeam = teams.filter(function (t) { return t.code === 'KC'; })[0];
-          var opp = teams.filter(function (t) { return t.code !== 'KC'; })[0];
+          var teams = match.teams || [];
 
           function setTeam(id, code, name, img) {
             var logo = document.getElementById('kc-flash-logo-' + id);
@@ -196,8 +202,8 @@
               logo.src = '/assets/img/teams/' + (code || '').toLowerCase() + '.webp';
             }
           }
-          if (opp) setTeam('a', opp.code, opp.name, opp.image);
-          if (kcTeam) setTeam('b', kcTeam.code, kcTeam.name, kcTeam.image);
+          if (teams[0]) setTeam('a', teams[0].code, teams[0].name, teams[0].image);
+          if (teams[1]) setTeam('b', teams[1].code, teams[1].name, teams[1].image);
 
           var eyebrow = document.getElementById('kc-flash-eyebrow');
           var count = document.getElementById('kc-flash-count');
@@ -209,16 +215,16 @@
           }
 
           function render() {
-            if (kc.state === 'inProgress') {
+            if (match.state === 'inProgress') {
               if (eyebrow) eyebrow.innerHTML = '<span class="kc-flash-dot kc-flash-dot-live"></span> LIVE';
               if (count) count.textContent = 'Das Spiel läuft — jetzt wetten.';
               return;
             }
-            var start = kc.startTime ? new Date(kc.startTime).getTime() : 0;
+            var start = match.startTime ? new Date(match.startTime).getTime() : 0;
             var diff = start - Date.now();
-            if (eyebrow && kc.startTime) {
-              var sameDay = new Date(kc.startTime).toDateString() === new Date().toDateString();
-              eyebrow.innerHTML = '<span class="kc-flash-dot"></span> ' + (sameDay ? 'KC spielt heute' : 'KC spielt am ' + fmtDay(kc.startTime));
+            if (eyebrow && match.startTime) {
+              var sameDay = new Date(match.startTime).toDateString() === new Date().toDateString();
+              eyebrow.innerHTML = '<span class="kc-flash-dot"></span> ' + (sameDay ? 'Top-Spiel heute' : 'Top-Spiel am ' + fmtDay(match.startTime));
             }
             if (diff <= 0) {
               if (count) count.textContent = 'Anpfiff steht bevor — jetzt wetten.';
@@ -239,7 +245,7 @@
           function dismiss() {
             el.hidden = true;
             if (timer) clearInterval(timer);
-            try { localStorage.setItem(key, '1'); } catch (e) {}
+            try { store.setItem(key, '1'); } catch (e) {}
           }
           var c = el.querySelector('.kc-flash-close');
           if (c) c.addEventListener('click', dismiss);
