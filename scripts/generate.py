@@ -446,9 +446,9 @@ def build_toc(body, lang):
     if not items:
         return ""
     return (
-        '<nav class="toc" aria-label="' + STRINGS[lang]["toc"] + '">'
-        f'<span class="toc-title">{STRINGS[lang]["toc"]}</span>'
-        f'<ol>{"".join(items)}</ol></nav>'
+        '<details class="toc">'
+        f'<summary class="toc-title">{STRINGS[lang]["toc"]} <span class="toc-toggle">▾</span></summary>'
+        f'<ol>{"".join(items)}</ol></details>'
     )
 
 
