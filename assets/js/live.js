@@ -22,6 +22,8 @@
       standingsPending: "Le classement sera disponible dès les premiers résultats des Worlds 2026.",
       noStandings: "Aucun classement pour cette phase.",
       livePrefix: "En direct : ", watchLive: "▶ Regarder en direct", loadStream: "Charger le stream",
+      matchTonight: "Le match du soir", matchLive: "Le match en direct", finalStage: "Phase finale",
+      betOn: "Parier sur", betNow: "Parier en direct",
       dayUnit: "j", locale: "fr-FR", tz: "Europe/Paris"
     },
     de: {
@@ -33,6 +35,8 @@
       standingsPending: "Die Tabelle wird verfügbar, sobald die ersten Ergebnisse der Worlds 2026 vorliegen.",
       noStandings: "Keine Tabelle für diese Phase.",
       livePrefix: "Live: ", watchLive: "▶ Live ansehen", loadStream: "Stream laden",
+      matchTonight: "Das Top-Spiel", matchLive: "Das Live-Spiel", finalStage: "Finalphase",
+      betOn: "Wetten auf", betNow: "Jetzt wetten",
       dayUnit: "T", locale: "de-DE", tz: "Europe/Berlin"
     }
   };
@@ -218,12 +222,49 @@
     return activeStage;
   }
 
+  function nextKnockoutMatch() {
+    if (!state || !state.stages) return null;
+    var inProg = null, upcoming = null;
+    state.stages.forEach(function (st) {
+      if (st.slug !== "knockouts") return;
+      (st.matches || []).forEach(function (m) {
+        var codes = (m.teams || []).map(function (t) { return t.code; });
+        var real = codes.length === 2 && codes.every(function (c) { return c && c !== "TBD"; });
+        if (!real) return;
+        if (m.state === "inProgress") { if (!inProg) inProg = m; }
+        else if (m.state === "unstarted") { if (!upcoming) upcoming = m; }
+      });
+    });
+    return inProg || upcoming || null;
+  }
+
+  function renderMatchNight() {
+    var el = document.getElementById("match-night");
+    if (!el) return;
+    var m = nextKnockoutMatch();
+    if (!m) { el.hidden = true; return; }
+    el.hidden = false;
+    var a = m.teams[0], b = m.teams[1];
+    var live = m.state === "inProgress";
+    var label = live ? t("matchLive") : t("matchTonight");
+    var cta = live ? t("betNow") : t("betOn") + " " + (a.code || "?") + " vs " + (b.code || "?");
+    el.innerHTML =
+      '<span class="match-night-eyebrow">🔥 ' + label + ' · ' + t("finalStage") + '</span>' +
+      '<div class="match-night-vs">' +
+        '<span class="mn-team">' + crest(a, "mn-crest") + ' ' + esc(a.code || "") + '</span>' +
+        '<span class="mn-time">' + (live ? '· ' + t("live") : '· ' + esc(fmtTime(m.startTime))) + '</span>' +
+        '<span class="mn-team">' + esc(b.code || "") + ' ' + crest(b, "mn-crest") + '</span>' +
+      '</div>' +
+      '<a class="cta-btn" href="/go/lol" rel="nofollow sponsored noopener" target="_blank">' + cta + ' <span class="cta-arrow">→</span></a>';
+  }
+
   function render() {
     activeStage = resolveActiveStage();
     renderCountdown();
     renderMatches();
     renderResults();
     renderStandings();
+    renderMatchNight();
     updateOtpBanner();
   }
 
