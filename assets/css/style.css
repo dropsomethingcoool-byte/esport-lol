@@ -1063,6 +1063,41 @@ article li { margin-bottom: 8px; }
 .verdict-text strong{color:var(--gold-2)}
 @media(max-width:720px){.verdict-card{flex-direction:column;align-items:flex-start;gap:8px}}
 
+/* Rosters / compositions */
+.roster{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:14px 0}
+.roster-team{background:var(--panel);border:1px solid var(--border);border-radius:var(--radius);padding:18px 20px}
+.roster-team h3{font-size:16px;margin-bottom:12px}
+.roster-list{list-style:none}
+.roster-list li{display:flex;align-items:center;gap:10px;padding:7px 0;border-bottom:1px solid var(--border);font-size:14.5px}
+.roster-list li:last-child{border-bottom:none}
+.roster-list .role{flex:none;width:64px;font-family:var(--font-mono);font-size:11px;letter-spacing:1px;text-transform:uppercase;color:var(--faint)}
+.roster-list .name{color:var(--text);font-weight:600}
+@media(max-width:720px){.roster{grid-template-columns:1fr}}
+
+/* Forme récente (V/D) */
+.form-line{display:flex;align-items:center;gap:12px;padding:10px 0;border-bottom:1px solid var(--border)}
+.form-line:last-child{border-bottom:none}
+.form-team{flex:none;width:60px;font-family:var(--font-mono);font-size:14px;color:var(--text);font-weight:600}
+.form-pills{display:flex;gap:6px;flex:1}
+.fp{width:26px;height:26px;display:flex;align-items:center;justify-content:center;border-radius:6px;font-weight:700;font-size:13px}
+.fp.w{background:rgba(34,197,94,.14);color:var(--bet2)}
+.fp.l{background:rgba(208,91,91,.14);color:var(--live)}
+.form-stat{flex:none;font-size:13px;color:var(--muted);font-family:var(--font-mono)}
+
+/* Probabilités (barres) */
+.prob-row{display:grid;grid-template-columns:56px 1fr 44px;gap:12px;align-items:center;padding:8px 0}
+.prob-team{font-family:var(--font-mono);font-size:14px;color:var(--text);font-weight:600}
+.prob-bar{height:12px;background:var(--panel2);border-radius:999px;overflow:hidden}
+.prob-fill{height:100%;background:linear-gradient(90deg,var(--gold3),var(--gold));border-radius:999px}
+.prob-val{font-family:var(--font-mono);font-size:13px;color:var(--gold2);text-align:right}
+
+/* Tableau cotes */
+.odds-table{width:100%;border-collapse:collapse;margin:14px 0}
+.odds-table th,.odds-table td{padding:12px 14px;text-align:left;border-bottom:1px solid var(--border);font-size:15px}
+.odds-table th{font-size:12px;letter-spacing:1px;text-transform:uppercase;color:var(--faint)}
+.odds-table tr:last-child td{border-bottom:none}
+.odds-table .odd{font-family:var(--font-mono);font-weight:700;color:var(--gold2);text-align:right}
+
 .source-line {
   margin-top: 20px;
   font-size: 13px;
