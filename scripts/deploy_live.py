@@ -44,8 +44,15 @@ def main():
     except Exception:
         ftp.mkd(path)
         ftp.cwd(path)
+    # Écriture atomique : upload vers un .tmp puis rename, pour ne jamais
+    # servir un live.json partiel si le transfert est interrompu (VPN actif).
     with open(LIVE, "rb") as f:
-        ftp.storbinary("STOR live.json", f)
+        ftp.storbinary("STOR live.json.tmp", f)
+    try:
+        ftp.delete("live.json")  # certains serveurs exigent la suppression avant rename
+    except Exception:
+        pass
+    ftp.rename("live.json.tmp", "live.json")
     ftp.quit()
     print("live.json déployé ✓")
 

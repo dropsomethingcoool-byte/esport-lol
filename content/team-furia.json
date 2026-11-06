@@ -1,0 +1,33 @@
+{
+  "slug": "team-furia",
+  "type": "article",
+  "silo": "teams",
+  "lang": "de",
+  "code": "FUR",
+  "name": "FURIA",
+  "region": "Brasilien · CBLOL",
+  "seed": "#2 CBLOL · Play-in",
+  "logo": "https://static.lolesports.com/teams/FURIA---black.png",
+  "title": "FURIA — Team bei den Worlds 2026",
+  "meta_title": "FURIA: Kader, Historie & Aussichten | Worlds 2026",
+  "meta_description": "Teamporträt FURIA bei den Worlds 2026: Brasilien · CBLOL, Seed #2 CBLOL. Historie, Kader und Aussichten für das Turnier.",
+  "h1": "FURIA",
+  "intro": "<p class=\"lead\"><strong>FURIA</strong> vertritt brasilien bei den <strong>Worlds 2026</strong> (Seed #2 CBLOL).</p>",
+  "body": "<div class=\"team-hero\"><img class=\"team-logo\" src=\"https://static.lolesports.com/teams/FURIA---black.png\" alt=\"Logo FURIA\" loading=\"lazy\"><div class=\"team-hero-meta\"><span class=\"team-region\">Brasilien · CBLOL</span><span class=\"team-seed\">Seed: #2 CBLOL · Play-in</span></div></div><h2>Geschichte</h2><p>FURIA ist eine anerkannte brasilianische Organisation, die in mehreren Esports aktiv ist. Die League-of-Legends-Abteilung bestreitet bei den Worlds 2026 das Play-in. FURIA ist für seine Professionalität und Fankultur bekannt. Die Organisation gehört zu den größten Brasiliens.</p><h2>Spielstil</h2><p>FURIA spielt mit viel Leidenschaft und Aggressivität. Das Team gibt nie auf und kämpft bis zum letzten Spiel.</p><h2>Aussichten für die Worlds 2026</h2><p>FURIA muss das Play-in überstehen, um den Swiss Stage zu erreichen. Eine Qualifikation wäre ein Meilenstein für die Organisation. Der Traum ist ein tiefer Run im Turnier.</p>",
+  "related": [
+    {
+      "slug": "teams",
+      "anchor": "alle Teams der Worlds"
+    },
+    {
+      "slug": "spielplan",
+      "anchor": "Spielplan der Worlds"
+    },
+    {
+      "slug": "ergebnisse",
+      "anchor": "Ergebnisse der Worlds"
+    }
+  ],
+  "date_modified": "2026-10-29",
+  "date_published": "2026-10-29"
+}

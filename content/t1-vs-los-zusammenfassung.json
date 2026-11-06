@@ -1,0 +1,41 @@
+{
+  "slug": "t1-vs-los-zusammenfassung",
+  "lang": "de",
+  "type": "article",
+  "silo": "blog",
+  "match_id": "115660540726095015",
+  "title": "T1 vs Los: Zusammenfassung",
+  "meta_title": "T1 vs Los: Zusammenfassung",
+  "meta_description": "T1 gewinnt 1-0 gegen Los bei den Worlds 2026.",
+  "h1": "T1 vs Los: Zusammenfassung",
+  "intro": "<p class=\"lead\">T1 hat Los bei den Worlds 2026 mit 1-0 geschlagen.</p>",
+  "body": "<div class=\"matchup-hero\"><div class=\"matchup-team\"><img class=\"matchup-logo\" src=\"https://static.lolesports.com/teams/1726801573959_539px-T1_2019_full_allmode.png\" alt=\"Logo T1 — Worlds 2026\" loading=\"lazy\"><span class=\"matchup-name\">T1</span></div><div class=\"matchup-score\"><span class=\"matchup-score-val\">1 – 0</span><span class=\"matchup-score-label\">Endergebnis</span></div><div class=\"matchup-team\"><img class=\"matchup-logo\" src=\"https://static.lolesports.com/teams/1784013312149_LOS-OLaranja.png\" alt=\"Logo Los — Worlds 2026\" loading=\"lazy\"><span class=\"matchup-name\">Los</span></div></div><h2>Der Spielverlauf</h2><p>T1 setzte sich in diesem Bo1 gegen Los durch. Ein klarer 1:0-Sieg.</p>\n<h2>Wie es für beide Teams weitergeht</h2><p>Im Swiss Stage braucht es 3 Siege für die Qualifikation und 3 Niederlagen für das Aus. T1 verbessert sich im Tableau, Los muss im nächsten Spiel reagieren.</p>\n<h2>Match nochmal ansehen</h2><div class=\"vod-embed\"><iframe src=\"https://www.youtube.com/embed/VzymjkPh5wk\" title=\"Match nochmal ansehen\" loading=\"lazy\" allowfullscreen allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture\"></iframe></div>\n<p class=\"source-line\">Quelle: <a href=\"https://lolesports.com\" rel=\"nofollow noopener\" target=\"_blank\">Lolesports</a> — offizielle Spieldaten.</p>",
+  "related": [
+    {
+      "slug": "spielplan",
+      "anchor": "Spielplan der Worlds"
+    },
+    {
+      "slug": "tabelle",
+      "anchor": "Tabelle der Worlds"
+    },
+    {
+      "slug": "ergebnisse",
+      "anchor": "Ergebnisse live"
+    },
+    {
+      "slug": "teams",
+      "anchor": "Teams der Worlds"
+    },
+    {
+      "slug": "team-t1",
+      "anchor": "Teamporträt T1"
+    },
+    {
+      "slug": "team-los-grandes",
+      "anchor": "Teamporträt Los Grandes"
+    }
+  ],
+  "date_modified": "2026-10-29",
+  "date_published": "2026-10-29"
+}

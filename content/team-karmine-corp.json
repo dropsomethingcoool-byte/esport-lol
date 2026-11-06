@@ -1,0 +1,33 @@
+{
+  "slug": "team-karmine-corp",
+  "type": "article",
+  "silo": "teams",
+  "lang": "de",
+  "code": "KC",
+  "name": "Karmine Corp",
+  "region": "EMEA · LEC",
+  "seed": "#3 LEC · Play-in",
+  "logo": "https://static.lolesports.com/teams/1704714951336_KC.png",
+  "title": "Karmine Corp — Team bei den Worlds 2026",
+  "meta_title": "Karmine Corp: Kader, Historie & Aussichten | Worlds 2026",
+  "meta_description": "Teamporträt Karmine Corp bei den Worlds 2026: EMEA · LEC, Seed #3 LEC. Historie, Kader und Aussichten für das Turnier.",
+  "h1": "Karmine Corp",
+  "intro": "<p class=\"lead\"><strong>Karmine Corp</strong> vertritt emea bei den <strong>Worlds 2026</strong> (Seed #3 LEC).</p>",
+  "body": "<div class=\"team-hero\"><img class=\"team-logo\" src=\"https://static.lolesports.com/teams/1704714951336_KC.png\" alt=\"Logo Karmine Corp\" loading=\"lazy\"><div class=\"team-hero-meta\"><span class=\"team-region\">EMEA · LEC</span><span class=\"team-seed\">Seed: #3 LEC · Play-in</span></div></div><h2>Geschichte</h2><p>Karmine Corp ist die französische Organisation mit der größten Fangemeinde Europas. Getragen von einer leidenschaftlichen Community wuchs der Klub rasant von der Amateur-Szene in den LEC. Das Team bestreitet bei den Worlds 2026 das Play-in. Die Unterstützung der Fans macht Karmine Corp zu einem besonderen Gegner.</p><h2>Schlüsselspieler</h2><p>Canna (Top), Yike (Jungle), Vladi (Mid), Caliste (ADC) und Targamas (Support) sind der Kern von Karmine Corp.</p><h2>Spielstil</h2><p>Karmine Corp spielt aggressiv und mit dem Publikum im Rücken. Die Community ist ein spürbarer Faktor.</p><h2>Aussichten für die Worlds 2026</h2><p>Karmine Corp peilt zuerst die Qualifikation für den Swiss Stage an, dann eine starke Kampagne. Publikum und Aggressivität machen das Team gefährlich. Eine Überraschung wäre typisch für diesen Klub.</p>",
+  "related": [
+    {
+      "slug": "teams",
+      "anchor": "alle Teams der Worlds"
+    },
+    {
+      "slug": "spielplan",
+      "anchor": "Spielplan der Worlds"
+    },
+    {
+      "slug": "ergebnisse",
+      "anchor": "Ergebnisse der Worlds"
+    }
+  ],
+  "date_modified": "2026-10-29",
+  "date_published": "2026-10-29"
+}

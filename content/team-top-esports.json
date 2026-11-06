@@ -1,0 +1,33 @@
+{
+  "slug": "team-top-esports",
+  "type": "article",
+  "silo": "teams",
+  "lang": "de",
+  "code": "TES",
+  "name": "Top Esports",
+  "region": "China · LPL",
+  "seed": "#3 LPL",
+  "logo": "https://static.lolesports.com/teams/1592592064571_TopEsportsTES-01-FullonDark.png",
+  "title": "Top Esports — Team bei den Worlds 2026",
+  "meta_title": "Top Esports: Kader, Historie & Aussichten | Worlds 2026",
+  "meta_description": "Teamporträt Top Esports bei den Worlds 2026: China · LPL, Seed #3 LPL. Historie, Kader und Aussichten für das Turnier.",
+  "h1": "Top Esports",
+  "intro": "<p class=\"lead\"><strong>Top Esports</strong> vertritt china bei den <strong>Worlds 2026</strong> (Seed #3 LPL).</p>",
+  "body": "<div class=\"team-hero\"><img class=\"team-logo\" src=\"https://static.lolesports.com/teams/1592592064571_TopEsportsTES-01-FullonDark.png\" alt=\"Logo Top Esports\" loading=\"lazy\"><div class=\"team-hero-meta\"><span class=\"team-region\">China · LPL</span><span class=\"team-seed\">Seed: #3 LPL</span></div></div><h2>Geschichte</h2><p>Top Esports ist ein Traditionsklub der LPL, angeführt von Superstar JackeyLove. Das Team gehört seit Jahren zur Spitze der chinesischen Liga. Kollektiv stark, hat TES bei internationalen Turnieren immer wieder für Überraschungen gesorgt. Die Organisation steht für offensive, teamfight-orientierte Spiele.</p><h2>Schlüsselspieler</h2><p>369 (Top), Creme (Mid), JackeyLove (ADC) und Crisp (Support) prägen Top Esports.</p><h2>Spielstil</h2><p>Top Esports ist um JackeyLove gebaut: ein teamfight-orientiertes Team, das auf den entscheidenden Moment wartet.</p><h2>Aussichten für die Worlds 2026</h2><p>Als dritter chinesischer Seed kommt Top Esports als Außenseiter, der die Favoriten ärgern kann. Ein tiefer Run ist möglich, wenn JackeyLove in Topform ist.</p>",
+  "related": [
+    {
+      "slug": "teams",
+      "anchor": "alle Teams der Worlds"
+    },
+    {
+      "slug": "spielplan",
+      "anchor": "Spielplan der Worlds"
+    },
+    {
+      "slug": "ergebnisse",
+      "anchor": "Ergebnisse der Worlds"
+    }
+  ],
+  "date_modified": "2026-10-29",
+  "date_published": "2026-10-29"
+}

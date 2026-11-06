@@ -35,6 +35,7 @@ from datetime import datetime
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CONTENT = os.path.join(ROOT, "content")
 BLOG = os.path.join(CONTENT, "blog.json")
+BLOG_DE = os.path.join(CONTENT, "blog-de.json")
 START = "<!-- RECAPS_START -->"
 END = "<!-- RECAPS_END -->"
 
@@ -68,6 +69,7 @@ def build_content_json(spec):
     date = spec.get("date") or today()
     return {
         "slug": slug,
+        "lang": spec.get("lang", "fr"),
         "type": "article",
         "silo": "blog",
         "match_id": spec["match_id"],
@@ -83,7 +85,7 @@ def build_content_json(spec):
     }, slug
 
 
-def collect_recaps():
+def collect_recaps(lang="fr"):
     """Retourne les articles « résumé de match » (match_id présent), du plus récent au plus ancien."""
     recaps = []
     for fn in sorted(os.listdir(CONTENT)):
@@ -93,7 +95,7 @@ def collect_recaps():
             d = load_json(os.path.join(CONTENT, fn))
         except Exception:
             continue
-        if isinstance(d, dict) and d.get("match_id"):
+        if isinstance(d, dict) and d.get("match_id") and d.get("lang", "fr") == lang:
             recaps.append(d)
     recaps.sort(key=lambda d: (d.get("date_published") or ""), reverse=True)
     return recaps
@@ -112,8 +114,8 @@ def recap_list_html(recaps):
     return "\n".join(items)
 
 
-def update_blog(recaps):
-    blog = load_json(BLOG)
+def update_blog(recaps, blog_path=BLOG):
+    blog = load_json(blog_path)
     body = blog.get("body", "")
     html = recap_list_html(recaps)
     if START in body and END in body:
@@ -123,7 +125,7 @@ def update_blog(recaps):
         body = f'{body}\n<h2>Résumés de matchs</h2>\n{START}\n{html}\n{END}\n'
     blog["body"] = body
     blog["date_modified"] = today()
-    with open(BLOG, "w", encoding="utf-8") as f:
+    with open(blog_path, "w", encoding="utf-8") as f:
         json.dump(blog, f, ensure_ascii=False, indent=2)
 
 
@@ -153,8 +155,12 @@ def main():
         json.dump(content_json, f, ensure_ascii=False, indent=2)
     print(f"✓ article créé : content/{slug}.json")
 
-    update_blog(collect_recaps())
-    print("✓ blog.json mis à jour")
+    if content_json["lang"] == "de":
+        update_blog(collect_recaps("de"), BLOG_DE)
+        print("✓ blog-de.json mis à jour")
+    else:
+        update_blog(collect_recaps("fr"))
+        print("✓ blog.json mis à jour")
 
     rc, msg = run([sys.executable, os.path.join(ROOT, "scripts", "generate.py")])
     if rc != 0:

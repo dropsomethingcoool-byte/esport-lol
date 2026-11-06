@@ -1,0 +1,33 @@
+{
+  "slug": "team-mvk-esports",
+  "type": "article",
+  "silo": "teams",
+  "lang": "de",
+  "code": "MVK",
+  "name": "MVK Esports",
+  "region": "APAC · LCP",
+  "seed": "#3 LCP · Play-in",
+  "logo": "https://static.lolesports.com/teams/1767089709161_White_Logo.png",
+  "title": "MVK Esports — Team bei den Worlds 2026",
+  "meta_title": "MVK Esports: Kader, Historie & Aussichten | Worlds 2026",
+  "meta_description": "Teamporträt MVK Esports bei den Worlds 2026: APAC · LCP, Seed #3 LCP. Historie, Kader und Aussichten für das Turnier.",
+  "h1": "MVK Esports",
+  "intro": "<p class=\"lead\"><strong>MVK Esports</strong> vertritt apac bei den <strong>Worlds 2026</strong> (Seed #3 LCP).</p>",
+  "body": "<div class=\"team-hero\"><img class=\"team-logo\" src=\"https://static.lolesports.com/teams/1767089709161_White_Logo.png\" alt=\"Logo MVK Esports\" loading=\"lazy\"><div class=\"team-hero-meta\"><span class=\"team-region\">APAC · LCP</span><span class=\"team-seed\">Seed: #3 LCP · Play-in</span></div></div><h2>Geschichte</h2><p>MVK Esports ist eine vietnamesische Formation aus der LCP-Szene. Das Team sicherte sich seinen Worlds-Platz über das Play-in. MVK steht für den neuen Ehrgeiz der vietnamesischen Esport-Szene. Die Organisation ist noch jung, aber ambitioniert.</p><h2>Spielstil</h2><p>MVK Esports spielt mutig und risikofreudig. Als Underdog sucht das Team von Beginn an den offenen Kampf.</p><h2>Aussichten für die Worlds 2026</h2><p>MVK Esports muss das Play-in überstehen, um den Swiss Stage zu erreichen. Eine Qualifikation wäre bereits ein großer Erfolg für die Struktur.</p>",
+  "related": [
+    {
+      "slug": "teams",
+      "anchor": "alle Teams der Worlds"
+    },
+    {
+      "slug": "spielplan",
+      "anchor": "Spielplan der Worlds"
+    },
+    {
+      "slug": "ergebnisse",
+      "anchor": "Ergebnisse der Worlds"
+    }
+  ],
+  "date_modified": "2026-10-29",
+  "date_published": "2026-10-29"
+}

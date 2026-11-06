@@ -50,7 +50,7 @@ def main():
     batch = "\n".join(lines) + "\n"
 
     r = subprocess.run(
-        ["sshpass", "-p", pw, "sftp", "-oBatchMode=no",
+        ["sshpass", "-p", pw, "sftp", "-4", "-oBatchMode=no",
          "-oStrictHostKeyChecking=accept-new", "-oConnectTimeout=20",
          f"{user}@{host}"],
         input=batch, capture_output=True, text=True, timeout=600,

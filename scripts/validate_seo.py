@@ -14,6 +14,12 @@ MIN_WORDS = 800
 MIN_WORDS_MONEY = 2000
 MONEY_MARKERS = ("cta-box", "go/lol", "betninja")
 
+# Mentions légales gambling exigées sur les pages money, localisées par langue.
+GAMBLING_MENTIONS = {
+    "fr": ["18 ans", "joueurs info service", "09 74 75 13 13", "dépendance"],
+    "de": ["18 jahren", "süchtig", "0800 1372700", "bzga"],
+}
+
 
 def text(html):
     return re.sub(r"<[^>]+>", " ", html)
@@ -92,18 +98,26 @@ def validate(p, all_pages):
         errs.append("lien vide (#) présent")
 
     # maillage sortant : au moins 2 liens internes contextuels (cible : 2-3)
-    out_links = set(re.findall(r'href="(/[a-z0-9-]+/)"', body))
+    # Gère le préfixe de langue /de/... (le slug = la partie après /de/)
+    out_links = set()
+    for m in re.findall(r'href="(/[a-z0-9/-]+/)"', body):
+        s = m.strip("/")
+        if s.startswith("de/"):
+            s = s[3:]
+        if s and all(re.fullmatch(r"[a-z0-9-]+", part) for part in s.split("/")):
+            out_links.add(s)
     if len(out_links) < 2:
         errs.append(f"seulement {len(out_links)} lien(s) interne(s) dans le body (< 2)")
-    for l in out_links:
-        s = l.strip("/")
+    for s in out_links:
         if not any(q.get("slug") == s for q in all_pages):
-            errs.append(f"lien interne cassé : {l}")
+            errs.append(f"lien interne cassé : /{s}/")
 
-    # mentions légales gambling uniquement sur les pages paris
+    # mentions légales gambling uniquement sur les pages paris (localisées FR/DE)
     if is_money_page(p):
         btxt = text(body).lower()
-        for k in ["18 ans", "joueurs info service", "09 74 75 13 13", "dépendance"]:
+        lang = p.get("lang", "fr")
+        mentions = GAMBLING_MENTIONS.get(lang, GAMBLING_MENTIONS["fr"])
+        for k in mentions:
             if k not in btxt:
                 errs.append(f"mention manquante : {k}")
 

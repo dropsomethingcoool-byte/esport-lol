@@ -1,0 +1,33 @@
+{
+  "slug": "team-lyon",
+  "type": "article",
+  "silo": "teams",
+  "lang": "de",
+  "code": "LYN",
+  "name": "LYON",
+  "region": "Nordamerika · LCS",
+  "seed": "#2 LCS",
+  "logo": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/7/78/LYON_%282024_American_Team%29logo_std.png",
+  "title": "LYON — Team bei den Worlds 2026",
+  "meta_title": "LYON: Kader, Historie & Aussichten | Worlds 2026",
+  "meta_description": "Teamporträt LYON bei den Worlds 2026: Nordamerika · LCS, Seed #2 LCS. Historie, Kader und Aussichten für das Turnier.",
+  "h1": "LYON",
+  "intro": "<p class=\"lead\"><strong>LYON</strong> vertritt nordamerika bei den <strong>Worlds 2026</strong> (Seed #2 LCS).</p>",
+  "body": "<div class=\"team-hero\"><img class=\"team-logo\" src=\"https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/7/78/LYON_%282024_American_Team%29logo_std.png\" alt=\"Logo LYON\" loading=\"lazy\"><div class=\"team-hero-meta\"><span class=\"team-region\">Nordamerika · LCS</span><span class=\"team-seed\">Seed: #2 LCS</span></div></div><h2>Geschichte</h2><p>LYON ist eine nordamerikanische Formation im Aufwind. Über die LCS-Playoffs 2026 qualifizierte sich das Team für die Worlds. Die Organisation setzt auf einen jungen, hungrigen Kader. LYON steht für den neuen Aufschwung der nordamerikanischen Szene.</p><h2>Spielstil</h2><p>LYON setzt auf einen jungen, mutigen Spielstil. Das Team scheut keine riskanten Entscheidungen.</p><h2>Aussichten für die Worlds 2026</h2><p>Als zweiter nordamerikanischer Seed geht LYON ohne Druck in die Worlds. Ein oder zwei Siege wären bereits beachtlich. Die Qualifikation für den Swiss Stage ist das Ziel.</p>",
+  "related": [
+    {
+      "slug": "teams",
+      "anchor": "alle Teams der Worlds"
+    },
+    {
+      "slug": "spielplan",
+      "anchor": "Spielplan der Worlds"
+    },
+    {
+      "slug": "ergebnisse",
+      "anchor": "Ergebnisse der Worlds"
+    }
+  ],
+  "date_modified": "2026-10-29",
+  "date_published": "2026-10-29"
+}

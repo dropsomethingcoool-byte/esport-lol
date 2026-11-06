@@ -1,0 +1,33 @@
+{
+  "slug": "team-cloud9-kia",
+  "type": "article",
+  "silo": "teams",
+  "lang": "de",
+  "code": "C9",
+  "name": "Cloud9 Kia",
+  "region": "Nordamerika · LCS",
+  "seed": "#3 LCS · Play-in",
+  "logo": "https://static.lolesports.com/teams/1736924120254_C9Kia_IconBlue_Transparent_2000x2000.png",
+  "title": "Cloud9 Kia — Team bei den Worlds 2026",
+  "meta_title": "Cloud9 Kia: Kader, Historie & Aussichten | Worlds 2026",
+  "meta_description": "Teamporträt Cloud9 Kia bei den Worlds 2026: Nordamerika · LCS, Seed #3 LCS. Historie, Kader und Aussichten für das Turnier.",
+  "h1": "Cloud9 Kia",
+  "intro": "<p class=\"lead\"><strong>Cloud9 Kia</strong> vertritt nordamerika bei den <strong>Worlds 2026</strong> (Seed #3 LCS).</p>",
+  "body": "<div class=\"team-hero\"><img class=\"team-logo\" src=\"https://static.lolesports.com/teams/1736924120254_C9Kia_IconBlue_Transparent_2000x2000.png\" alt=\"Logo Cloud9 Kia\" loading=\"lazy\"><div class=\"team-hero-meta\"><span class=\"team-region\">Nordamerika · LCS</span><span class=\"team-seed\">Seed: #3 LCS · Play-in</span></div></div><h2>Geschichte</h2><p>Cloud9 ist eine ikonische nordamerikanische Organisation, die seit Jahren auf höchstem Niveau spielt. Mit dem Einstieg von Kia erweiterte das Team seine Ambitionen. Cloud9 ist für seine Fankultur und unkonventionellen Ideen bekannt. In diesem Jahr läuft das Team über das Play-in.</p><h2>Schlüsselspieler</h2><p>Thanatos (Top), Blaber (Jungle), Loki (Mid), Zven (ADC) und Vulcan (Support) bilden Cloud9 Kia.</p><h2>Spielstil</h2><p>Cloud9 ist für unkonventionelle Strategien und kreative Drafts bekannt. Das Team überrascht Gegner regelmäßig mit neuen Ideen.</p><h2>Aussichten für die Worlds 2026</h2><p>Cloud9 Kia muss zunächst das Play-in überstehen, um den Swiss Stage zu erreichen. Einmal qualifiziert, kann das Team für Überraschungen sorgen. Die Erfahrung auf großen Bühnen ist ein Plus.</p>",
+  "related": [
+    {
+      "slug": "teams",
+      "anchor": "alle Teams der Worlds"
+    },
+    {
+      "slug": "spielplan",
+      "anchor": "Spielplan der Worlds"
+    },
+    {
+      "slug": "ergebnisse",
+      "anchor": "Ergebnisse der Worlds"
+    }
+  ],
+  "date_modified": "2026-10-29",
+  "date_published": "2026-10-29"
+}

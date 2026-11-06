@@ -1,0 +1,33 @@
+{
+  "slug": "team-team-liquid",
+  "type": "article",
+  "silo": "teams",
+  "lang": "de",
+  "code": "TL",
+  "name": "Team Liquid",
+  "region": "Nordamerika · LCS",
+  "seed": "#1 LCS",
+  "logo": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/b/bf/Team_Liquidlogo_std.png",
+  "title": "Team Liquid — Team bei den Worlds 2026",
+  "meta_title": "Team Liquid: Kader, Historie & Aussichten | Worlds 2026",
+  "meta_description": "Teamporträt Team Liquid bei den Worlds 2026: Nordamerika · LCS, Seed #1 LCS. Historie, Kader und Aussichten für das Turnier.",
+  "h1": "Team Liquid",
+  "intro": "<p class=\"lead\"><strong>Team Liquid</strong> vertritt nordamerika bei den <strong>Worlds 2026</strong> (Seed #1 LCS).</p>",
+  "body": "<div class=\"team-hero\"><img class=\"team-logo\" src=\"https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/b/bf/Team_Liquidlogo_std.png\" alt=\"Logo Team Liquid\" loading=\"lazy\"><div class=\"team-hero-meta\"><span class=\"team-region\">Nordamerika · LCS</span><span class=\"team-seed\">Seed: #1 LCS</span></div></div><h2>Geschichte</h2><p>Team Liquid ist die erfolgreichste Organisation Nordamerikas. Um CoreJJ und einen stabilen Kern dominiert das Team die LCS. Die Organisation ist in zahlreichen Esports aktiv und gehört zu den etabliertesten der Welt. In League of Legends steht Team Liquid seit Jahren an der Spitze Nordamerikas.</p><h2>Schlüsselspieler</h2><p>Impact (Top), UmTi (Jungle), APA (Mid), Yeon (ADC) und CoreJJ (Support) dominieren die LCS.</p><h2>Spielstil</h2><p>Team Liquid setzt auf Makro-Spiel und CoreJJs Spielübersicht, um Gegner systematisch zu ersticken.</p><h2>Aussichten für die Worlds 2026</h2><p>Als erster nordamerikanischer Seed trägt Team Liquid die Hoffnungen seiner Region. Den Swiss Stage zu überstehen wäre bereits ein Erfolg. Ein tiefer Run wäre eine Sensation für Nordamerika.</p>",
+  "related": [
+    {
+      "slug": "teams",
+      "anchor": "alle Teams der Worlds"
+    },
+    {
+      "slug": "spielplan",
+      "anchor": "Spielplan der Worlds"
+    },
+    {
+      "slug": "ergebnisse",
+      "anchor": "Ergebnisse der Worlds"
+    }
+  ],
+  "date_modified": "2026-10-29",
+  "date_published": "2026-10-29"
+}

@@ -10,6 +10,13 @@ Usage :
 import os
 import ftplib
 import getpass
+import socket
+
+# Force IPv4 : quand le VPN est actif, IPv6 est cassé et ftplib pend sur getaddrinfo.
+_orig_getaddrinfo = socket.getaddrinfo
+def _getaddrinfo_v4(host, port, family=0, type=0, proto=0, flags=0):
+    return _orig_getaddrinfo(host, port, socket.AF_INET, type, proto, flags)
+socket.getaddrinfo = _getaddrinfo_v4
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = os.path.join(ROOT, "site")

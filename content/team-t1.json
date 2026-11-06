@@ -1,0 +1,37 @@
+{
+  "slug": "team-t1",
+  "type": "article",
+  "silo": "teams",
+  "lang": "de",
+  "code": "T1",
+  "name": "T1",
+  "region": "Südkorea · LCK",
+  "seed": "#3 LCK",
+  "logo": "https://static.lolesports.com/teams/1726801573959_539px-T1_2019_full_allmode.png",
+  "title": "T1 — Team bei den Worlds 2026",
+  "meta_title": "T1: Kader, Historie & Aussichten | Worlds 2026",
+  "meta_description": "Teamporträt T1 bei den Worlds 2026: Südkorea · LCK, Seed #3 LCK. Historie, Kader und Aussichten für das Turnier.",
+  "h1": "T1",
+  "intro": "<p class=\"lead\"><strong>T1</strong> vertritt südkorea bei den <strong>Worlds 2026</strong> (Seed #3 LCK).</p>",
+  "body": "<div class=\"team-hero\"><img class=\"team-logo\" src=\"https://static.lolesports.com/teams/1726801573959_539px-T1_2019_full_allmode.png\" alt=\"Logo T1\" loading=\"lazy\"><div class=\"team-hero-meta\"><span class=\"team-region\">Südkorea · LCK</span><span class=\"team-seed\">Seed: #3 LCK</span></div></div><h2>Geschichte</h2><p>T1, früher unter dem Namen SK Telecom T1 bekannt, ist die erfolgreichste Organisation der League-of-Legends-Geschichte. Mit Faker als Kapitän gewann das Team fünf Weltmeistertitel, mehr als jede andere Organisation. T1 ist seit über einem Jahrzehnt Stammgast in den internationalen K.o.-Phasen. Trotz wechselhafter regulärer Saisons bleibt T1 auf den großen Bühnen stets gefährlich.</p><h2>Schlüsselspieler</h2><p>Doran (Top), Oner (Jungle), Faker (Mid) und Keria (Support) führen T1 an.</p><h2>Spielstil</h2><p>T1 ist für seine Teamfights und Fakers Führung bekannt. Das Team kann Spiele aus scheinbar aussichtslosen Situationen drehen.</p><h2>Aussichten für die Worlds 2026</h2><p>Als dritter koreanischer Seed geht T1 ohne den Druck des Top-Favoriten in die Worlds 2026. Die Erfahrung und das Erbe des Rekordmeisters machen das Team an jedem Tag zu einem Gegner für den Titel. Niemand schreibt T1 ab.</p>",
+  "related": [
+    {
+      "slug": "teams",
+      "anchor": "alle Teams der Worlds"
+    },
+    {
+      "slug": "spielplan",
+      "anchor": "Spielplan der Worlds"
+    },
+    {
+      "slug": "ergebnisse",
+      "anchor": "Ergebnisse der Worlds"
+    },
+    {
+      "slug": "spieler-faker",
+      "anchor": "Faker, der Midlaner von T1"
+    }
+  ],
+  "date_modified": "2026-10-29",
+  "date_published": "2026-10-29"
+}

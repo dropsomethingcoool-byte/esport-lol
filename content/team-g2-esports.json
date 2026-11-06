@@ -1,0 +1,37 @@
+{
+  "slug": "team-g2-esports",
+  "type": "article",
+  "silo": "teams",
+  "lang": "de",
+  "code": "G2",
+  "name": "G2 Esports",
+  "region": "EMEA · LEC",
+  "seed": "#1 LEC",
+  "logo": "https://static.lolesports.com/teams/G2-FullonDark.png",
+  "title": "G2 Esports — Team bei den Worlds 2026",
+  "meta_title": "G2 Esports: Kader, Historie & Aussichten | Worlds 2026",
+  "meta_description": "Teamporträt G2 Esports bei den Worlds 2026: EMEA · LEC, Seed #1 LEC. Historie, Kader und Aussichten für das Turnier.",
+  "h1": "G2 Esports",
+  "intro": "<p class=\"lead\"><strong>G2 Esports</strong> vertritt emea bei den <strong>Worlds 2026</strong> (Seed #1 LEC).</p>",
+  "body": "<div class=\"team-hero\"><img class=\"team-logo\" src=\"https://static.lolesports.com/teams/G2-FullonDark.png\" alt=\"Logo G2 Esports\" loading=\"lazy\"><div class=\"team-hero-meta\"><span class=\"team-region\">EMEA · LEC</span><span class=\"team-seed\">Seed: #1 LEC</span></div></div><h2>Geschichte</h2><p>G2 Esports ist die erfolgreichste Organisation Europas. Mit BrokenBlade, Perkz und Hans Sama stellt G2 die Referenz im LEC dar. Das Team erreichte mehrfach internationale Finals und gewann 2019 den MSI-Titel. G2 ist bekannt für kreative Drafts und einen flexiblen Spielstil, der Gegner immer wieder überrascht.</p><h2>Schlüsselspieler</h2><p>BrokenBlade (Top), SkewMond (Jungle), Perkz (Mid), Hans Sama (ADC) und Labrov (Support) bilden das Rückgrat.</p><h2>Spielstil</h2><p>G2 ist für kreative Drafts und flexible Spielstile bekannt. Das Team scheut keine unkonventionellen Picks.</p><h2>Aussichten für die Worlds 2026</h2><p>Als Europameister peilt G2 mindestens das Viertelfinale an und träumt von einem erneuten Weltfinale. G2 ist das Aushängeschild der EMEA-Region und trägt die Hoffnungen des Westens.</p>",
+  "related": [
+    {
+      "slug": "teams",
+      "anchor": "alle Teams der Worlds"
+    },
+    {
+      "slug": "spielplan",
+      "anchor": "Spielplan der Worlds"
+    },
+    {
+      "slug": "ergebnisse",
+      "anchor": "Ergebnisse der Worlds"
+    },
+    {
+      "slug": "spieler-brokenblade",
+      "anchor": "BrokenBlade, der Toplaner von G2"
+    }
+  ],
+  "date_modified": "2026-10-29",
+  "date_published": "2026-10-29"
+}

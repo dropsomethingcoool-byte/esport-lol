@@ -45,7 +45,7 @@ def fetch_live():
         return json.loads(r.read().decode())
 
 
-def published_match_ids():
+def published_match_ids(lang=None):
     ids = set()
     for fn in os.listdir(CONTENT):
         if not fn.endswith(".json"):
@@ -53,6 +53,8 @@ def published_match_ids():
         try:
             with open(os.path.join(CONTENT, fn), encoding="utf-8") as f:
                 d = json.load(f)
+            if lang is not None and d.get("lang", "fr") != lang:
+                continue
             if d.get("match_id"):
                 ids.add(d["match_id"])
         except Exception:
@@ -69,9 +71,12 @@ def completed_matches(live):
     return out
 
 
-def fetch_vods_html(match_id):
+def fetch_vods_html(match_id, lang="fr"):
+    prefer = "de-DE" if lang == "de" else "fr-FR"
+    hl = "de-DE" if lang == "de" else "fr-FR"
+    title = "Match nochmal ansehen" if lang == "de" else "Revivre le match"
     try:
-        d = http_json(f"{LOL_API}/getEventDetails?hl=fr-FR&id={match_id}",
+        d = http_json(f"{LOL_API}/getEventDetails?hl={hl}&id={match_id}",
                       headers={"x-api-key": LOL_KEY})
         games = ((d.get("data", {}).get("event", {}) or {}).get("match") or {}).get("games") or []
         urls = []
@@ -81,10 +86,10 @@ def fetch_vods_html(match_id):
                 continue
             for v in (g.get("vods") or []):
                 if v.get("provider") == "youtube":
-                    if v.get("locale") == "fr-FR":
+                    if v.get("locale") == prefer:
                         urls.append(f"https://www.youtube.com/watch?v={v.get('parameter')}")
-                        loc = "fr-FR"
-                    elif v.get("locale") == "en-US" and loc != "fr-FR":
+                        loc = prefer
+                    elif v.get("locale") == "en-US" and loc != prefer:
                         urls.append(f"https://www.youtube.com/watch?v={v.get('parameter')}")
                         loc = loc or "en-US"
                     break
@@ -92,7 +97,7 @@ def fetch_vods_html(match_id):
         if not uniq:
             return ""
         e = uniq[0].replace("/watch?v=", "/embed/")
-        return (f'<div class="vod-embed"><iframe src="{e}" title="Revivre le match (VOD)" loading="lazy" '
+        return (f'<div class="vod-embed"><iframe src="{e}" title="{title}" loading="lazy" '
                 f'allowfullscreen allow="accelerometer; autoplay; clipboard-write; encrypted-media; '
                 f'gyroscope; picture-in-picture"></iframe></div>')
     except Exception:

@@ -1,0 +1,41 @@
+{
+  "slug": "tes-vs-al-zusammenfassung",
+  "lang": "de",
+  "type": "article",
+  "silo": "blog",
+  "match_id": "115660540726095029",
+  "title": "Top Esports vs Anyone's Legend: Zusammenfassung",
+  "meta_title": "Top Esports vs Anyone's Legend: Zusammenfassung",
+  "meta_description": "Top Esports gewinnt 1-0 gegen Anyone's Legend bei den Worlds 2026.",
+  "h1": "Top Esports vs Anyone's Legend: Zusammenfassung",
+  "intro": "<p class=\"lead\">Top Esports hat Anyone's Legend bei den Worlds 2026 mit 1-0 geschlagen.</p>",
+  "body": "<div class=\"matchup-hero\"><div class=\"matchup-team\"><img class=\"matchup-logo\" src=\"https://static.lolesports.com/teams/1592592064571_TopEsportsTES-01-FullonDark.png\" alt=\"Logo Top Esports — Worlds 2026\" loading=\"lazy\"><span class=\"matchup-name\">Top Esports</span></div><div class=\"matchup-score\"><span class=\"matchup-score-val\">1 – 0</span><span class=\"matchup-score-label\">Endergebnis</span></div><div class=\"matchup-team\"><img class=\"matchup-logo\" src=\"https://static.lolesports.com/teams/1641199582689_.png\" alt=\"Logo Anyone's Legend — Worlds 2026\" loading=\"lazy\"><span class=\"matchup-name\">Anyone's Legend</span></div></div><h2>Der Spielverlauf</h2><p>Top Esports setzte sich in diesem Bo1 gegen Anyone's Legend durch. Ein klarer 1:0-Sieg.</p>\n<h2>Wie es für beide Teams weitergeht</h2><p>Im Swiss Stage braucht es 3 Siege für die Qualifikation und 3 Niederlagen für das Aus. Top Esports verbessert sich im Tableau, Anyone's Legend muss im nächsten Spiel reagieren.</p>\n<h2>Match nochmal ansehen</h2><div class=\"vod-embed\"><iframe src=\"https://www.youtube.com/embed/gLw65-r-MSI\" title=\"Match nochmal ansehen\" loading=\"lazy\" allowfullscreen allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture\"></iframe></div>\n<p class=\"source-line\">Quelle: <a href=\"https://lolesports.com\" rel=\"nofollow noopener\" target=\"_blank\">Lolesports</a> — offizielle Spieldaten.</p>",
+  "related": [
+    {
+      "slug": "spielplan",
+      "anchor": "Spielplan der Worlds"
+    },
+    {
+      "slug": "tabelle",
+      "anchor": "Tabelle der Worlds"
+    },
+    {
+      "slug": "ergebnisse",
+      "anchor": "Ergebnisse live"
+    },
+    {
+      "slug": "teams",
+      "anchor": "Teams der Worlds"
+    },
+    {
+      "slug": "team-top-esports",
+      "anchor": "Teamporträt Top Esports"
+    },
+    {
+      "slug": "team-anyones-legend",
+      "anchor": "Teamporträt Anyone's Legend"
+    }
+  ],
+  "date_modified": "2026-10-29",
+  "date_published": "2026-10-29"
+}

@@ -1,0 +1,37 @@
+{
+  "slug": "team-dplus-kia",
+  "type": "article",
+  "silo": "teams",
+  "lang": "de",
+  "code": "DK",
+  "name": "Dplus Kia",
+  "region": "Südkorea · LCK",
+  "seed": "#4 LCK",
+  "logo": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/5/55/Dplus_Kialogo_std.png",
+  "title": "Dplus Kia — Team bei den Worlds 2026",
+  "meta_title": "Dplus Kia: Kader, Historie & Aussichten | Worlds 2026",
+  "meta_description": "Teamporträt Dplus Kia bei den Worlds 2026: Südkorea · LCK, Seed #4 LCK. Historie, Kader und Aussichten für das Turnier.",
+  "h1": "Dplus Kia",
+  "intro": "<p class=\"lead\"><strong>Dplus Kia</strong> vertritt südkorea bei den <strong>Worlds 2026</strong> (Seed #4 LCK).</p>",
+  "body": "<div class=\"team-hero\"><img class=\"team-logo\" src=\"https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/5/55/Dplus_Kialogo_std.png\" alt=\"Logo Dplus Kia\" loading=\"lazy\"><div class=\"team-hero-meta\"><span class=\"team-region\">Südkorea · LCK</span><span class=\"team-seed\">Seed: #4 LCK</span></div></div><h2>Geschichte</h2><p>Dplus Kia ist der Nachfolger von DAMWON Gaming, das 2020 den Weltmeistertitel gewann. Nach dem Rebranding und dem Einstieg des Automobilherstellers Kia blieb das Team eine feste Größe der LCK. Um Superstar ShowMaker herum strebt die Organisation nach einigen wechselhaften Saisons zurück an die Spitze. Dplus Kia hat eine hohe Obergrenze, aber auch unbeständige Phasen.</p><h2>Schlüsselspieler</h2><p>Siwoo (Top), Lucid (Jungle), ShowMaker (Mid), Aiming (ADC) und BeryL (Support) bilden den Kern.</p><h2>Spielstil</h2><p>Dplus Kia spielt um ShowMaker herum: kreativ, unberechenbar und stets bereit für den unkonventionellen Play.</p><h2>Aussichten für die Worlds 2026</h2><p>Als vierter koreanischer Seed hat Dplus Kia eine hohe Obergrenze, aber auch Schwankungen. Ob es den Swiss Stage übersteht, hängt von seiner Konstanz ab. Ein tiefer Run ist möglich, wenn das Team sein Niveau abruft.</p>",
+  "related": [
+    {
+      "slug": "teams",
+      "anchor": "alle Teams der Worlds"
+    },
+    {
+      "slug": "spielplan",
+      "anchor": "Spielplan der Worlds"
+    },
+    {
+      "slug": "ergebnisse",
+      "anchor": "Ergebnisse der Worlds"
+    },
+    {
+      "slug": "spieler-showmaker",
+      "anchor": "ShowMaker, der Midlaner von Dplus Kia"
+    }
+  ],
+  "date_modified": "2026-10-29",
+  "date_published": "2026-10-29"
+}

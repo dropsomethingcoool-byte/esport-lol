@@ -1,0 +1,33 @@
+{
+  "slug": "team-ctbc-flying-oyster",
+  "type": "article",
+  "silo": "teams",
+  "lang": "de",
+  "code": "CFO",
+  "name": "CTBC Flying Oyster",
+  "region": "APAC · LCP",
+  "seed": "#2 LCP",
+  "logo": "https://static.lolesports.com/teams/1656307849320_CFO_Logo.png",
+  "title": "CTBC Flying Oyster — Team bei den Worlds 2026",
+  "meta_title": "CTBC Flying Oyster: Kader, Historie & Aussichten | Worlds 2026",
+  "meta_description": "Teamporträt CTBC Flying Oyster bei den Worlds 2026: APAC · LCP, Seed #2 LCP. Historie, Kader und Aussichten für das Turnier.",
+  "h1": "CTBC Flying Oyster",
+  "intro": "<p class=\"lead\"><strong>CTBC Flying Oyster</strong> vertritt apac bei den <strong>Worlds 2026</strong> (Seed #2 LCP).</p>",
+  "body": "<div class=\"team-hero\"><img class=\"team-logo\" src=\"https://static.lolesports.com/teams/1656307849320_CFO_Logo.png\" alt=\"Logo CTBC Flying Oyster\" loading=\"lazy\"><div class=\"team-hero-meta\"><span class=\"team-region\">APAC · LCP</span><span class=\"team-seed\">Seed: #2 LCP</span></div></div><h2>Geschichte</h2><p>CTBC Flying Oyster ist eine regelmäßige taiwanesische Formation der LCP. Das Team ist häufig bei internationalen Turnieren vertreten. Die Organisation gehört zur etablierten Szene Taiwans. CFO setzt auf einen disziplinierten, teamorientierten Spielstil.</p><h2>Spielstil</h2><p>CTBC Flying Oyster setzt auf Disziplin und Teamplay. Das Team spielt kontrolliert und wartet auf die Fehler des Gegners.</p><h2>Aussichten für die Worlds 2026</h2><p>Als zweiter APAC-Seed startet CTBC Flying Oyster als Außenseiter. Jeder Sieg im Swiss Stage wäre eine Leistung. Die Qualifikation zu erreichen ist das primäre Ziel.</p>",
+  "related": [
+    {
+      "slug": "teams",
+      "anchor": "alle Teams der Worlds"
+    },
+    {
+      "slug": "spielplan",
+      "anchor": "Spielplan der Worlds"
+    },
+    {
+      "slug": "ergebnisse",
+      "anchor": "Ergebnisse der Worlds"
+    }
+  ],
+  "date_modified": "2026-10-29",
+  "date_published": "2026-10-29"
+}

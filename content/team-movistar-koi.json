@@ -1,0 +1,33 @@
+{
+  "slug": "team-movistar-koi",
+  "type": "article",
+  "silo": "teams",
+  "lang": "de",
+  "code": "MKOI",
+  "name": "Movistar KOI",
+  "region": "EMEA · LEC",
+  "seed": "#2 LEC",
+  "logo": "https://static.lolesports.com/teams/1734012609283_MKOI_FullColor_Blue.png",
+  "title": "Movistar KOI — Team bei den Worlds 2026",
+  "meta_title": "Movistar KOI: Kader, Historie & Aussichten | Worlds 2026",
+  "meta_description": "Teamporträt Movistar KOI bei den Worlds 2026: EMEA · LEC, Seed #2 LEC. Historie, Kader und Aussichten für das Turnier.",
+  "h1": "Movistar KOI",
+  "intro": "<p class=\"lead\"><strong>Movistar KOI</strong> vertritt emea bei den <strong>Worlds 2026</strong> (Seed #2 LEC).</p>",
+  "body": "<div class=\"team-hero\"><img class=\"team-logo\" src=\"https://static.lolesports.com/teams/1734012609283_MKOI_FullColor_Blue.png\" alt=\"Logo Movistar KOI\" loading=\"lazy\"><div class=\"team-hero-meta\"><span class=\"team-region\">EMEA · LEC</span><span class=\"team-seed\">Seed: #2 LEC</span></div></div><h2>Geschichte</h2><p>Movistar KOI entstand aus der Fusion der spanischen Marke KOI und MAD Lions. Die Struktur zählt zu den ambitioniertesten Europas. Der Kader vereint iberische Talente und internationale Neuzugänge. Movistar KOI verfügt über eine der größten Fangemeinden der Region.</p><h2>Schlüsselspieler</h2><p>Myrwn (Top), Elyoya (Jungle), Jojopyun (Mid), Supa (ADC) und Alvaro (Support) formen den Kader.</p><h2>Spielstil</h2><p>Movistar KOI spielt um seine iberischen Talente herum. Das Team ist für seine Aggressivität und emotionale Spielweise bekannt.</p><h2>Aussichten für die Worlds 2026</h2><p>Als zweiter EMEA-Seed will Movistar KOI seinen Status als europäische Nummer zwei bestätigen. Die K.o.-Phase zu erreichen ist das klare Ziel. Ein Überraschen der Favoriten ist möglich.</p>",
+  "related": [
+    {
+      "slug": "teams",
+      "anchor": "alle Teams der Worlds"
+    },
+    {
+      "slug": "spielplan",
+      "anchor": "Spielplan der Worlds"
+    },
+    {
+      "slug": "ergebnisse",
+      "anchor": "Ergebnisse der Worlds"
+    }
+  ],
+  "date_modified": "2026-10-29",
+  "date_published": "2026-10-29"
+}

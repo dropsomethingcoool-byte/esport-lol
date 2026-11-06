@@ -1,0 +1,55 @@
+{
+  "home": {
+    "label": "Startseite",
+    "slug": "index"
+  },
+  "silos": [
+    {
+      "label": "Worlds Live",
+      "slug": "spielplan",
+      "hub_label": "Spielplan",
+      "pages": [
+        {
+          "label": "Ergebnisse",
+          "slug": "ergebnisse"
+        },
+        {
+          "label": "Tabelle",
+          "slug": "tabelle"
+        }
+      ]
+    },
+    {
+      "label": "Teams",
+      "slug": "teams",
+      "pages": [
+        {
+          "label": "Spieler",
+          "slug": "spieler"
+        }
+      ],
+      "hub_label": "Alle Teams"
+    },
+    {
+      "label": "Blog",
+      "slug": "blog",
+      "pages": []
+    },
+    {
+      "label": "Wetten",
+      "slug": "wetten-auf-lol",
+      "hub_label": "Auf LoL wetten",
+      "pages": []
+    }
+  ],
+  "static": [
+    {
+      "label": "Über uns",
+      "slug": "ueber-uns"
+    },
+    {
+      "label": "Kontakt",
+      "slug": "kontakt"
+    }
+  ]
+}

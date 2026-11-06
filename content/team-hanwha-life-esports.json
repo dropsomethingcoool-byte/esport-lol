@@ -1,0 +1,37 @@
+{
+  "slug": "team-hanwha-life-esports",
+  "type": "article",
+  "silo": "teams",
+  "lang": "de",
+  "code": "HLE",
+  "name": "Hanwha Life Esports",
+  "region": "Südkorea · LCK",
+  "seed": "#2 LCK · MSI-Sieger 2026",
+  "logo": "https://static.lolesports.com/teams/1631819564399_hle-2021-worlds.png",
+  "title": "Hanwha Life Esports — Team bei den Worlds 2026",
+  "meta_title": "Hanwha Life Esports: Kader, Historie & Aussichten | Worlds 2026",
+  "meta_description": "Teamporträt Hanwha Life Esports bei den Worlds 2026: Südkorea · LCK, Seed #2 LCK. Historie, Kader und Aussichten für das Turnier.",
+  "h1": "Hanwha Life Esports",
+  "intro": "<p class=\"lead\"><strong>Hanwha Life Esports</strong> vertritt südkorea bei den <strong>Worlds 2026</strong> (Seed #2 LCK).</p>",
+  "body": "<div class=\"team-hero\"><img class=\"team-logo\" src=\"https://static.lolesports.com/teams/1631819564399_hle-2021-worlds.png\" alt=\"Logo Hanwha Life Esports\" loading=\"lazy\"><div class=\"team-hero-meta\"><span class=\"team-region\">Südkorea · LCK</span><span class=\"team-seed\">Seed: #2 LCK · MSI-Sieger 2026</span></div></div><h2>Geschichte</h2><p>Hanwha Life Esports wird vom südkoreanischen Versicherungskonzern Hanwha Life Insurance getragen und zählt zu den finanzstärksten Teams der LCK. Über mehrere Saisons baute die Organisation einen Kader auf, der 2026 mit dem MSI-Titel den größten Erfolg der Vereinsgeschichte feierte. Der Kader um Zeus, Kanavi, Zeka und Gumayusi gehört zu den talentiertesten der Welt. Hanwha Life kombiniert individuelle Klasse mit einer professionellen Struktur.</p><h2>Schlüsselspieler</h2><p>Zeus (Top), Kanavi (Jungle), Zeka (Mid), Gumayusi (ADC) und Delight (Support) sind die Schlüsselspieler.</p><h2>Spielstil</h2><p>Hanwha Life spielt aggressiv und talentgetrieben. Die individuelle Klasse von Zeus und Zeka macht das Team in jedem Duell gefährlich.</p><h2>Aussichten für die Worlds 2026</h2><p>Als MSI-Sieger zählt Hanwha Life zu den größten Titelanwärtern der Worlds 2026. Die Erwartungen sind hoch, und der Abstand zur Spitze ist gering. Ein Finaleinzug wäre die logische Fortsetzung einer starken Saison.</p>",
+  "related": [
+    {
+      "slug": "teams",
+      "anchor": "alle Teams der Worlds"
+    },
+    {
+      "slug": "spielplan",
+      "anchor": "Spielplan der Worlds"
+    },
+    {
+      "slug": "ergebnisse",
+      "anchor": "Ergebnisse der Worlds"
+    },
+    {
+      "slug": "spieler-zeus",
+      "anchor": "Zeus, der Toplaner von Hanwha Life"
+    }
+  ],
+  "date_modified": "2026-10-29",
+  "date_published": "2026-10-29"
+}

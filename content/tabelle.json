@@ -1,0 +1,28 @@
+{
+  "slug": "tabelle",
+  "lang": "de",
+  "type": "page",
+  "silo": "spielplan",
+  "title": "Tabelle — Worlds League of Legends",
+  "meta_title": "Worlds LoL 2026 Tabelle live | esport-lol",
+  "meta_description": "Die Tabelle der League of Legends Worlds 2026 live: Siege, Niederlagen und Ausscheiden, aktualisiert nach jedem Match.",
+  "h1": "Tabelle der Worlds LoL 2026",
+  "intro": "<p class=\"lead\">Die <strong>Tabelle der Worlds 2026</strong> live: Siege, Niederlagen und Ausscheiden im Überblick.</p>",
+  "body": "<p>Der <strong>Swiss Stage</strong> ist beendet. Die <strong>K.o.-Phase</strong> läuft — Siege, Niederlagen und Ausscheiden der K.o.-Runde.</p><div class=\"stage-toggle\"><button class=\"stage-btn active\" data-stage=\"knockouts\" type=\"button\">K.o.-Phase</button><button class=\"stage-btn\" data-stage=\"swiss\" type=\"button\">Swiss Stage</button><button class=\"stage-btn\" data-stage=\"play_ins\" type=\"button\">Play-in</button></div><div id=\"live-standings\" class=\"standings\"></div><p>Die Tabelle wird <strong>in Echtzeit</strong> nach jedem Match aktualisiert.</p><p><a class=\"pill\" href=\"/de/spielplan/\">Spielplan ansehen <span class=\"arrow\">→</span></a><a class=\"pill\" href=\"/de/ergebnisse/\">Ergebnisse ansehen <span class=\"arrow\">→</span></a></p>",
+  "related": [
+    {
+      "slug": "spielplan",
+      "anchor": "Spielplan der Worlds"
+    },
+    {
+      "slug": "ergebnisse",
+      "anchor": "Ergebnisse der Worlds"
+    },
+    {
+      "slug": "worlds-2026-spielplan",
+      "anchor": "Worlds 2026 im Überblick"
+    }
+  ],
+  "date_modified": "2026-11-04",
+  "date_published": "2026-10-28"
+}

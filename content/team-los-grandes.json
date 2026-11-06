@@ -1,0 +1,33 @@
+{
+  "slug": "team-los-grandes",
+  "type": "article",
+  "silo": "teams",
+  "lang": "de",
+  "code": "LOS",
+  "name": "Los Grandes",
+  "region": "Brasilien · CBLOL",
+  "seed": "#1 CBLOL",
+  "logo": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/3/3c/L%C3%98Slogo_std.png",
+  "title": "Los Grandes — Team bei den Worlds 2026",
+  "meta_title": "Los Grandes: Kader, Historie & Aussichten | Worlds 2026",
+  "meta_description": "Teamporträt Los Grandes bei den Worlds 2026: Brasilien · CBLOL, Seed #1 CBLOL. Historie, Kader und Aussichten für das Turnier.",
+  "h1": "Los Grandes",
+  "intro": "<p class=\"lead\"><strong>Los Grandes</strong> vertritt brasilien bei den <strong>Worlds 2026</strong> (Seed #1 CBLOL).</p>",
+  "body": "<div class=\"team-hero\"><img class=\"team-logo\" src=\"https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/3/3c/L%C3%98Slogo_std.png\" alt=\"Logo Los Grandes\" loading=\"lazy\"><div class=\"team-hero-meta\"><span class=\"team-region\">Brasilien · CBLOL</span><span class=\"team-seed\">Seed: #1 CBLOL</span></div></div><h2>Geschichte</h2><p>Los Grandes hat das CBLOL 2026 gewonnen und vertritt das beste brasilianische Team. Das Team trägt die Hoffnungen der leidenschaftlichen südamerikanischen Szene. Los Grandes ist für seine aggressive Spielweise bekannt. Der Titel in Brasilien war der größte Erfolg der Vereinsgeschichte.</p><h2>Spielstil</h2><p>Los Grandes ist für seine aggressive, kampfbetonte Spielweise bekannt. Das Team sucht ständig den Teamfight.</p><h2>Aussichten für die Worlds 2026</h2><p>Als erster brasilianischer Seed will Los Grandes gegen die Top-Teams bestehen. Eine starke Vorstellung im Swiss Stage wäre ein Erfolg. Das Team will seiner Region eine schöne Geschichte bieten.</p>",
+  "related": [
+    {
+      "slug": "teams",
+      "anchor": "alle Teams der Worlds"
+    },
+    {
+      "slug": "spielplan",
+      "anchor": "Spielplan der Worlds"
+    },
+    {
+      "slug": "ergebnisse",
+      "anchor": "Ergebnisse der Worlds"
+    }
+  ],
+  "date_modified": "2026-10-29",
+  "date_published": "2026-10-29"
+}

@@ -1,0 +1,28 @@
+{
+  "slug": "spieler",
+  "type": "hub",
+  "silo": "teams",
+  "lang": "de",
+  "title": "Spieler der Worlds 2026 — League of Legends",
+  "meta_title": "Spieler der Worlds LoL 2026 | esport-lol",
+  "meta_description": "Spielerprofile der Worlds League of Legends 2026: Profil, Erfolge und Spielstil der Stars des Turniers.",
+  "h1": "Spieler der Worlds 2026",
+  "intro": "<p class=\"lead\">Die <strong>Spieler der Worlds 2026</strong>: Profil, Erfolge und Spielstil der Stars.</p>",
+  "body": "<p>Die <strong>Spielerprofile</strong> der Worlds 2026: Profil, Erfolge, Spielstil und Rolle im Team.</p><div class=\"players-grid\"><a class=\"player-tile\" href=\"/spieler-brokenblade/\"><img src=\"/assets/img/players/brokenblade.webp\" alt=\"BrokenBlade, Toplane von G2 Esports — Worlds 2026\" loading=\"lazy\"><span class=\"pt-name\">BrokenBlade</span><span class=\"pt-meta\">Toplane · G2 Esports</span></a><a class=\"player-tile\" href=\"/spieler-chovy/\"><img src=\"/assets/img/players/chovy.webp\" alt=\"Chovy, Midlane von Gen.G — Worlds 2026\" loading=\"lazy\"><span class=\"pt-name\">Chovy</span><span class=\"pt-meta\">Midlane · Gen.G</span></a><a class=\"player-tile\" href=\"/spieler-faker/\"><img src=\"/assets/img/players/faker.webp\" alt=\"Faker, Midlane von T1 — Worlds 2026\" loading=\"lazy\"><span class=\"pt-name\">Faker</span><span class=\"pt-meta\">Midlane · T1</span></a><a class=\"player-tile\" href=\"/spieler-showmaker/\"><img src=\"/assets/img/players/showmaker.webp\" alt=\"ShowMaker, Midlane von Dplus Kia — Worlds 2026\" loading=\"lazy\"><span class=\"pt-name\">ShowMaker</span><span class=\"pt-meta\">Midlane · Dplus Kia</span></a><a class=\"player-tile\" href=\"/spieler-zeus/\"><img src=\"/assets/img/players/zeus.webp\" alt=\"Zeus, Toplane von Hanwha Life Esports — Worlds 2026\" loading=\"lazy\"><span class=\"pt-name\">Zeus</span><span class=\"pt-meta\">Toplane · Hanwha Life Esports</span></a></div>",
+  "related": [
+    {
+      "slug": "teams",
+      "anchor": "Alle Teams der Worlds"
+    },
+    {
+      "slug": "spielplan",
+      "anchor": "Spielplan der Worlds"
+    },
+    {
+      "slug": "ergebnisse",
+      "anchor": "Ergebnisse der Worlds"
+    }
+  ],
+  "date_modified": "2026-10-29",
+  "date_published": "2026-10-29"
+}

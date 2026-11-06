@@ -42,7 +42,12 @@ def deploy_sftp(env):
     user = env["FTP_USER"]
     pw = env["FTP_PASSWORD"]
     path = (env.get("FTP_PATH") or "public_html").strip("/")
-    batch = f"cd {shlex.quote(path)}\nput {shlex.quote(LIVE)} live.json\nbye\n"
+    batch = (
+        f"cd {shlex.quote(path)}\n"
+        f"put {shlex.quote(LIVE)} live.json.tmp\n"
+        f"rename live.json.tmp live.json\n"
+        f"bye\n"
+    )
     r = subprocess.run(
         ["sshpass", "-p", pw, "sftp",
          "-oBatchMode=no",

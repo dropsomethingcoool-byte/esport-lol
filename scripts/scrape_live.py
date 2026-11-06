@@ -50,7 +50,12 @@ def fetch_standings():
 
 
 def fetch_schedule_times():
-    """Retourne {(code1, code2): startTime_utc} depuis getSchedule (best-effort)."""
+    """Retourne {match_id: startTime_utc} depuis getSchedule (best-effort).
+
+    Clé = id de match (unique), PAS le couple de codes équipes : deux
+    confrontations identiques (ex. MKOI vs T1 en 2025 puis 2026) ont des
+    ids différents. Indexer par codes écrasait l'heure 2026 par celle de 2025.
+    """
     times = {}
     pages = [None, "bmV3ZXI6OjExNTY2MDU0MDcyNjA5NTA5Nw=="]
     queries = []
@@ -61,7 +66,6 @@ def fetch_schedule_times():
         queries.append(q)
     queries.append(f"/getSchedule?hl=fr-FR&tournamentId={TID}")
 
-    seen = set()
     for q in queries:
         try:
             d = get(q)
@@ -69,11 +73,9 @@ def fetch_schedule_times():
             continue
         for e in d.get("data", {}).get("schedule", {}).get("events", []):
             m = e.get("match") or {}
-            teams = m.get("teams") or []
-            codes = sorted(t.get("code", "") for t in teams if t.get("code") not in ("TBD", "", None))
-            if len(codes) == 2 and tuple(codes) not in seen:
-                seen.add(tuple(codes))
-                times[tuple(codes)] = e.get("startTime")
+            mid = m.get("id")
+            if mid and e.get("startTime"):
+                times[mid] = e.get("startTime")
     return times
 
 
@@ -260,8 +262,7 @@ def main():
             for sec in st.get("sections", []):
                 for m in sec.get("matches", []):
                     teams = [parse_team(t) for t in m.get("teams", [])]
-                    codes = sorted(t["code"] for t in teams if t["code"] not in ("TBD", "", None))
-                    start = times.get(tuple(codes)) if len(codes) == 2 else None
+                    start = times.get(m.get("id"))
                     match = {
                         "id": m.get("id"),
                         "state": m.get("state"),       # unstarted / inProgress / completed

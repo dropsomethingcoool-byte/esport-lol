@@ -1,0 +1,33 @@
+{
+  "slug": "team-bilibili-gaming",
+  "type": "article",
+  "silo": "teams",
+  "lang": "de",
+  "code": "BLG",
+  "name": "Bilibili Gaming",
+  "region": "China · LPL",
+  "seed": "#2 LPL",
+  "logo": "https://static.lolesports.com/teams/1682322954525_Bilibili_Gaming_logo_20211.png",
+  "title": "Bilibili Gaming — Team bei den Worlds 2026",
+  "meta_title": "Bilibili Gaming: Kader, Historie & Aussichten | Worlds 2026",
+  "meta_description": "Teamporträt Bilibili Gaming bei den Worlds 2026: China · LPL, Seed #2 LPL. Historie, Kader und Aussichten für das Turnier.",
+  "h1": "Bilibili Gaming",
+  "intro": "<p class=\"lead\"><strong>Bilibili Gaming</strong> vertritt china bei den <strong>Worlds 2026</strong> (Seed #2 LPL).</p>",
+  "body": "<div class=\"team-hero\"><img class=\"team-logo\" src=\"https://static.lolesports.com/teams/1682322954525_Bilibili_Gaming_logo_20211.png\" alt=\"Logo Bilibili Gaming\" loading=\"lazy\"><div class=\"team-hero-meta\"><span class=\"team-region\">China · LPL</span><span class=\"team-seed\">Seed: #2 LPL</span></div></div><h2>Geschichte</h2><p>Bilibili Gaming gehört seit Jahren zu den Spitzenteams der LPL. Mit Bin, Knight und Viper stand das Team mehrfach dicht vor dem Weltmeistertitel. Die Organisation wird von der chinesischen Videoplattform Bilibili getragen. Die Erfahrung auf den großen Bühnen macht BLG zu einem der gefährlichsten Teams der Welt.</p><h2>Schlüsselspieler</h2><p>Bin (Top), Xun (Jungle), Knight (Mid), Viper (ADC) und On (Support) sind die Stars.</p><h2>Spielstil</h2><p>Bilibili Gaming setzt auf die Carry-Qualitäten von Bin und Knight. Das Team spielt aggressiv und sucht früh den Vorteil.</p><h2>Aussichten für die Worlds 2026</h2><p>Als zweiter chinesischer Seed ist Bilibili Gaming ein ernsthafter Titelkandidat. Die Erfahrung aus den K.o.-Phasen macht das Team besonders gefährlich. Nach mehreren knappen Anläufen ist der Titel das erklärte Ziel.</p>",
+  "related": [
+    {
+      "slug": "teams",
+      "anchor": "alle Teams der Worlds"
+    },
+    {
+      "slug": "spielplan",
+      "anchor": "Spielplan der Worlds"
+    },
+    {
+      "slug": "ergebnisse",
+      "anchor": "Ergebnisse der Worlds"
+    }
+  ],
+  "date_modified": "2026-10-29",
+  "date_published": "2026-10-29"
+}

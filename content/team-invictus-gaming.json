@@ -1,0 +1,33 @@
+{
+  "slug": "team-invictus-gaming",
+  "type": "article",
+  "silo": "teams",
+  "lang": "de",
+  "code": "IG",
+  "name": "Invictus Gaming",
+  "region": "China · LPL",
+  "seed": "#4 LPL",
+  "logo": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/7/72/Invictus_Gaminglogo_std.png",
+  "title": "Invictus Gaming — Team bei den Worlds 2026",
+  "meta_title": "Invictus Gaming: Kader, Historie & Aussichten | Worlds 2026",
+  "meta_description": "Teamporträt Invictus Gaming bei den Worlds 2026: China · LPL, Seed #4 LPL. Historie, Kader und Aussichten für das Turnier.",
+  "h1": "Invictus Gaming",
+  "intro": "<p class=\"lead\"><strong>Invictus Gaming</strong> vertritt china bei den <strong>Worlds 2026</strong> (Seed #4 LPL).</p>",
+  "body": "<div class=\"team-hero\"><img class=\"team-logo\" src=\"https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/7/72/Invictus_Gaminglogo_std.png\" alt=\"Logo Invictus Gaming\" loading=\"lazy\"><div class=\"team-hero-meta\"><span class=\"team-region\">China · LPL</span><span class=\"team-seed\">Seed: #4 LPL</span></div></div><h2>Geschichte</h2><p>Invictus Gaming schrieb 2018 Geschichte, als das Team als erster chinesischer Vertreter den Weltmeistertitel gewann. Mit TheShy und Rookie versammelt IG erfahrene Champions, die diesen Triumph miterlebten. Die Organisation gehört zu den traditionsreichsten der LPL. Der Titel von 2018 bleibt ein Meilenstein der Liga.</p><h2>Schlüsselspieler</h2><p>TheShy (Top), JieJie (Jungle), Rookie (Mid), GALA (ADC) und Meiko (Support) bringen die Erfahrung ein.</p><h2>Spielstil</h2><p>Invictus Gaming setzt auf Erfahrung und die Aggressivität von TheShy auf der Toplane.</p><h2>Aussichten für die Worlds 2026</h2><p>Als vierter chinesischer Seed setzt Invictus Gaming auf Erfahrung, um die Prognosen zu widerlegen. Das Team ist ein unangenehmer Gegner im Swiss Stage. Ein Überraschen der Favoriten wäre typisch für dieses Team.</p>",
+  "related": [
+    {
+      "slug": "teams",
+      "anchor": "alle Teams der Worlds"
+    },
+    {
+      "slug": "spielplan",
+      "anchor": "Spielplan der Worlds"
+    },
+    {
+      "slug": "ergebnisse",
+      "anchor": "Ergebnisse der Worlds"
+    }
+  ],
+  "date_modified": "2026-10-29",
+  "date_published": "2026-10-29"
+}
