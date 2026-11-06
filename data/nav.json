@@ -5,7 +5,7 @@
   },
   "silos": [
     {
-      "label": "Suivi des Worlds",
+      "label": "Worlds",
       "slug": "planning",
       "pages": [
         {
@@ -38,17 +38,27 @@
       "pages": []
     },
     {
-      "label": "Paris esport",
+      "label": "Parier",
       "slug": "parier-worlds-lol",
       "hub_label": "Parier sur lol",
       "pages": [
         {
           "label": "Bonus BetNinja",
           "slug": "bonus-betninja"
+        }
+      ]
+    },
+    {
+      "label": "Pronostics",
+      "slug": "pronostics-worlds-lol",
+      "pages": [
+        {
+          "label": "T1 vs KC",
+          "slug": "t1-vs-kc-pronostic"
         },
         {
-          "label": "Pronostics Worlds",
-          "slug": "pronostics-worlds-lol"
+          "label": "GEN vs IG",
+          "slug": "gen-vs-ig-pronostic"
         }
       ]
     }
