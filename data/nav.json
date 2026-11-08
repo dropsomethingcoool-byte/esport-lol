@@ -59,6 +59,10 @@
         {
           "label": "GEN vs IG",
           "slug": "gen-vs-ig-pronostic"
+        },
+        {
+          "label": "T1 vs BLG",
+          "slug": "t1-vs-blg-pronostic"
         }
       ]
     }

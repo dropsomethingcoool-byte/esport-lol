@@ -1,17 +1,6 @@
 {
   "pages": [
     {
-      "slug": "joueur-bin",
-      "label": "Bin",
-      "keyword": "Bin",
-      "role": "Toplane",
-      "country": "Chine",
-      "team": "Bilibili Gaming",
-      "team_slug": "equipe-bilibili-gaming",
-      "photo": "/assets/img/players/bin.webp",
-      "facts": "Toplaner de Bilibili Gaming, finaliste des Worlds 2023 et 2024. Réputé pour ses initiations décisives."
-    },
-    {
       "slug": "joueur-corejj",
       "label": "CoreJJ",
       "keyword": "CoreJJ",

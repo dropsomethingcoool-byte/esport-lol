@@ -170,6 +170,11 @@ def build_body(a, b, na, nb, img_a, img_b, time_label, date_fr):
     )
 
 
+def today_iso():
+    from datetime import datetime, timezone
+    return datetime.now(timezone.utc).strftime("%Y-%m-%d")
+
+
 def fmt_date_fr(iso):
     try:
         from datetime import datetime, timezone, timedelta
@@ -247,8 +252,8 @@ def main():
             {"slug": "pronostics-worlds-lol", "anchor": "pronostics Worlds LoL"},
             {"slug": "blog", "anchor": "tous les articles"},
         ],
-        "date_modified": "2026-11-06",
-        "date_published": "2026-11-06",
+        "date_modified": today_iso(),
+        "date_published": today_iso(),
     }
 
     with open(out_path, "w", encoding="utf-8") as f:
