@@ -584,10 +584,13 @@ def build_sitemap(pages):
     entries = []
     for p in pages:
         lang = page_lang(p)
+        lastmod = (p.get("date_modified") or "").strip()
+        # N'émettre <lastmod> que si la date est ISO valide (sinon GSC « date non valide »).
+        lm = f"    <lastmod>{lastmod}</lastmod>\n" if re.match(r"^\d{4}-\d{2}-\d{2}", lastmod) else ""
         entries.append(
             "  <url>\n"
             f"    <loc>{abs_url(p['slug'], lang)}</loc>\n"
-            f"    <lastmod>{p.get('date_modified', '')}</lastmod>\n"
+            f"{lm}"
             "  </url>"
         )
     xml = (
