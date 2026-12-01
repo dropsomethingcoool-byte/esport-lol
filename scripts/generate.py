@@ -622,6 +622,19 @@ def build_htaccess():
         except Exception:
             recap_rules = ""
 
+    # Redirections 301 du retrait du silo DE (mapping fin DE -> FR, data/de_redirects.json)
+    de_rules = ""
+    dr = os.path.join(ROOT, "data", "de_redirects.json")
+    if os.path.exists(dr):
+        try:
+            for de_slug, fr_slug in json.load(open(dr, encoding="utf-8")).items():
+                target = "/" if fr_slug == "index" else f"/{fr_slug}/"
+                de_rules += f"RewriteRule ^de/{re.escape(de_slug)}/?$ {target} [L,R=301]\n"
+        except Exception:
+            de_rules = ""
+    # Filet de sécurité : tout le reste sous /de/ (home, /de/go, oublis) -> home FR.
+    de_rules += "RewriteRule ^de(?:/.*)?$ / [L,R=301]\n"
+
     content = (
         "RewriteEngine On\n"
         "\n"
@@ -634,15 +647,13 @@ def build_htaccess():
         "# Redirections permanentes (anciennes URLs)\n"
         "RewriteRule ^paris(/.*)?$ /parier-worlds-lol/ [L,R=301]\n" +
         recap_rules +
+        de_rules +
         "\n"
         "# Fichiers racine : slash final -> sans slash (évite les 404 des crawlers)\n"
         "RewriteRule ^([^/]+\\.[A-Za-z0-9]+)/$ /$1 [L,R=301]\n"
         "\n"
         "# Lien affilié BetNinja (go/lol -> trackeur partenaire)\n"
         "RewriteRule ^go/lol$ https://media.betninjapartners.com/redirect.aspx?pid=4008&bid=1497 [L,R=302]\n"
-        "\n"
-        "# Lien affilié SCORED (de/go -> trackeur partenaire)\n"
-        "RewriteRule ^de/go/?$ https://www.scored896512.com/de/sports?page=esports&mid=272648_2269296&fluid=8c1 [L,R=302]\n"
         "\n"
         "# Cache HTTP (assets statiques) — mod_headers\n"
         "<IfModule mod_headers.c>\n"
