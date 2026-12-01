@@ -47,24 +47,6 @@
           "slug": "bonus-betninja"
         }
       ]
-    },
-    {
-      "label": "Pronostics",
-      "slug": "pronostics-worlds-lol",
-      "pages": [
-        {
-          "label": "T1 vs KC",
-          "slug": "t1-vs-kc-pronostic"
-        },
-        {
-          "label": "GEN vs IG",
-          "slug": "gen-vs-ig-pronostic"
-        },
-        {
-          "label": "T1 vs BLG",
-          "slug": "t1-vs-blg-pronostic"
-        }
-      ]
     }
   ],
   "static": [

@@ -43,9 +43,7 @@
       </a>
       <button class="nav-toggle" aria-label="Ouvrir le menu" aria-expanded="false">☰</button>
       <nav class="site-nav" aria-label="Navigation principale">__NAV__</nav>
-      <div class="cta-affiliate header-cta">
-        <a class="cta-btn" href="/parier-worlds-lol/" data-go="L2dvL2xvbA==" rel="nofollow sponsored noopener" target="_blank">Parier <span class="cta-arrow">→</span></a>
-      </div>
+      
       <div class="lang-switch">
         <a href="/de/" hreflang="de" lang="de" aria-label="Deutsch" title="Deutsch">🇩🇪</a>
       </div>
@@ -81,14 +79,7 @@
     </div>
   </footer>
 
-  <div class="cta-affiliate cta-sticky">
-    <button class="cta-sticky-close" type="button" aria-label="Fermer">×</button>
-    <div class="cta-sticky-text">
-      <span class="cta-sticky-title">Parier sur les Worlds LoL 2026</span>
-      <span class="cta-sticky-sub">Bonus de dépôt 75&nbsp;% jusqu'à 500&nbsp;€ · BetNinja</span>
-    </div>
-    <a class="cta-btn" href="/parier-worlds-lol/" data-go="L2dvL2xvbA==" rel="nofollow sponsored noopener" target="_blank">Parier <span class="cta-arrow">→</span></a>
-  </div>
+  
 
   <script src="/assets/js/live.js" defer></script>
   <script>
@@ -101,17 +92,6 @@
           var open = n.classList.toggle('open');
           t.setAttribute('aria-expanded', open ? 'true' : 'false');
         });
-      }
-      // CTA sticky repliable (réapparaît à la prochaine visite)
-      var sc = document.querySelector('.cta-sticky');
-      if (sc) {
-        var scBtn = sc.querySelector('.cta-sticky-close');
-        if (scBtn) scBtn.addEventListener('click', function(){
-          sc.style.display = 'none';
-          document.body.classList.add('cta-closed');
-          try { sessionStorage.setItem('cta_sticky_closed', '1'); } catch (e) {}
-        });
-        try { if (sessionStorage.getItem('cta_sticky_closed') === '1') { sc.style.display = 'none'; document.body.classList.add('cta-closed'); } } catch (e) {}
       }
       // Révélation au scroll (éditorial, discret)
       var els = document.querySelectorAll('.reveal');
@@ -141,119 +121,5 @@
     })();
   </script>
 
-  <!-- Pop-up flash : parier sur le prochain match de la phase finale (une seule fois, réapparaît le jour J / en direct) -->
-  <div id="kc-flash" class="kc-flash-overlay" hidden>
-    <div class="kc-flash-modal" role="dialog" aria-modal="true" aria-label="Parier sur le prochain match de la phase finale">
-      <button class="kc-flash-close" type="button" aria-label="Fermer">×</button>
-      <span class="kc-flash-eyebrow" id="kc-flash-eyebrow"><span class="kc-flash-dot"></span> Prochain gros match</span>
-      <div class="kc-flash-vs">
-        <div class="kc-flash-team">
-          <img class="kc-flash-logo" id="kc-flash-logo-a" src="/assets/img/teams/t1.webp" alt="T1" loading="eager">
-          <div class="kc-flash-code" id="kc-flash-code-a">T1</div>
-        </div>
-        <div class="kc-flash-vs-badge">VS</div>
-        <div class="kc-flash-team">
-          <img class="kc-flash-logo" id="kc-flash-logo-b" src="/assets/img/teams/blg.webp" alt="Bilibili Gaming" loading="eager">
-          <div class="kc-flash-code" id="kc-flash-code-b">BLG</div>
-        </div>
-      </div>
-      <div class="kc-flash-count" id="kc-flash-count">—</div>
-      <a class="kc-flash-cta" href="/go/lol" rel="nofollow sponsored noopener" target="_blank">Parier sur le match →</a>
-      <p class="kc-flash-disclosure">18+ · Jouer comporte des risques · Lien partenaire.</p>
-    </div>
-  </div>
-  <script>
-    (function () {
-      fetch('/live.json', { cache: 'no-store' })
-        .then(function (r) { return r.json(); })
-        .then(function (d) {
-          var match = null;
-          (d.stages || []).forEach(function (st) {
-            if (st.slug !== 'knockouts') return;
-            (st.matches || []).forEach(function (m) {
-              var codes = (m.teams || []).map(function (t) { return t.code; });
-              var real = codes.length === 2 && codes.every(function (c) { return c && c !== 'TBD'; });
-              if (!real || (m.state !== 'unstarted' && m.state !== 'inProgress')) return;
-              if (m.state === 'inProgress') { match = m; return; }
-              if (!match) match = m;
-            });
-          });
-          if (!match) return;
-          var live = match.state === 'inProgress';
-          var sameDay = match.startTime ? (new Date(match.startTime).toDateString() === new Date().toDateString()) : false;
-          var reengage = live || sameDay;
-          var key = 'match_flash_' + (match.id || 'x') + (reengage ? '_live' : '');
-          var store = reengage ? sessionStorage : localStorage;
-          try { if (store.getItem(key) === '1') return; } catch (e) {}
-          var el = document.getElementById('kc-flash');
-          if (!el) return;
-
-          var teams = match.teams || [];
-
-          function setTeam(id, code, name, img) {
-            var logo = document.getElementById('kc-flash-logo-' + id);
-            var codeEl = document.getElementById('kc-flash-code-' + id);
-            if (codeEl) codeEl.textContent = code || '';
-            if (logo) {
-              logo.alt = name || code || '';
-              logo.onerror = function () {
-                if (img) { logo.onerror = null; logo.src = img.replace(/^http:/, 'https:'); }
-              };
-              logo.src = '/assets/img/teams/' + (code || '').toLowerCase() + '.webp';
-            }
-          }
-          if (teams[0]) setTeam('a', teams[0].code, teams[0].name, teams[0].image);
-          if (teams[1]) setTeam('b', teams[1].code, teams[1].name, teams[1].image);
-
-          var eyebrow = document.getElementById('kc-flash-eyebrow');
-          var count = document.getElementById('kc-flash-count');
-
-          function fmtDay(iso) {
-            try {
-              return new Intl.DateTimeFormat('fr-FR', { weekday: 'long', day: 'numeric', month: 'long' }).format(new Date(iso));
-            } catch (e) { return ''; }
-          }
-
-          function render() {
-            if (match.state === 'inProgress') {
-              if (eyebrow) eyebrow.innerHTML = '<span class="kc-flash-dot kc-flash-dot-live"></span> EN DIRECT';
-              if (count) count.textContent = 'La partie est lancée — pariez maintenant.';
-              return;
-            }
-            var start = match.startTime ? new Date(match.startTime).getTime() : 0;
-            var diff = start - Date.now();
-            if (eyebrow && match.startTime) {
-              var sameDay = new Date(match.startTime).toDateString() === new Date().toDateString();
-              eyebrow.innerHTML = '<span class="kc-flash-dot"></span> ' + (sameDay ? 'Gros match ce soir' : 'Gros match le ' + fmtDay(match.startTime));
-            }
-            if (diff <= 0) {
-              if (count) count.textContent = 'Coup d\u2019envoi imminent \u2014 pariez maintenant.';
-              return;
-            }
-            var h = Math.floor(diff / 3600000);
-            var m = Math.floor((diff % 3600000) / 60000);
-            var s = Math.floor((diff % 60000) / 1000);
-            if (count) count.textContent = '⏱ Coup d\u2019envoi dans ' + (h > 0 ? h + 'h ' : '') + m + 'min ' + s + 's';
-          }
-          render();
-          var timer = setInterval(render, 1000);
-
-          setTimeout(function () {
-            el.hidden = false;
-          }, 1200);
-
-          function dismiss() {
-            el.hidden = true;
-            if (timer) clearInterval(timer);
-            try { store.setItem(key, '1'); } catch (e) {}
-          }
-          var c = el.querySelector('.kc-flash-close');
-          if (c) c.addEventListener('click', dismiss);
-          el.addEventListener('click', function (e) { if (e.target === el) dismiss(); });
-          document.addEventListener('keydown', function (e) { if (e.key === 'Escape') dismiss(); });
-        })
-        .catch(function () { /* silencieux */ });
-    })();
-  </script>
-</body>
+  </body>
 </html>

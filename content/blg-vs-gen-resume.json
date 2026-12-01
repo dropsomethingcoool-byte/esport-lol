@@ -1,0 +1,33 @@
+{
+  "slug": "blg-vs-gen-resume",
+  "lang": "fr",
+  "type": "article",
+  "silo": "blog",
+  "match_id": "115660540726095133",
+  "title": "Bilibili Gaming vs Gen.G Esports : résumé du match",
+  "meta_title": "Bilibili Gaming vs Gen.G Esports : résumé du match",
+  "meta_description": "Bilibili Gaming s'impose 3-1 face à Gen.G Esports lors des Worlds 2026.",
+  "h1": "Bilibili Gaming vs Gen.G Esports : résumé du match",
+  "intro": "<p class=\"lead\">Bilibili Gaming a battu Gen.G Esports 3-1 aux Worlds 2026.</p>",
+  "body": "<div class=\"matchup-hero\"><div class=\"matchup-team\"><img class=\"matchup-logo\" src=\"https://static.lolesports.com/teams/1682322954525_Bilibili_Gaming_logo_20211.png\" alt=\"Logo Bilibili Gaming — Worlds 2026\" loading=\"lazy\"><span class=\"matchup-name\">Bilibili Gaming</span></div><div class=\"matchup-score\"><span class=\"matchup-score-val\">3 – 1</span><span class=\"matchup-score-label\">Score final</span></div><div class=\"matchup-team\"><img class=\"matchup-logo\" src=\"https://static.lolesports.com/teams/1773829250929_GENGLOGO_GOLD.png\" alt=\"Logo Gen.G Esports — Worlds 2026\" loading=\"lazy\"><span class=\"matchup-name\">Gen.G Esports</span></div></div><h2>Le déroulé de la série</h2><p>Bilibili Gaming s'impose 3-1 face à Gen.G Esports.</p>\n<h2>La suite pour les deux équipes</h2><p>En phase finale, chaque série est éliminatoire. Bilibili Gaming poursuit son parcours, tandis que Gen.G Esports est éliminé de la compétition.</p>\n<h2>Revivre le match</h2><div class=\"vod-embed\"><iframe src=\"https://www.youtube.com/embed/c5ZgeZ0QdDI\" title=\"Revivre le match\" loading=\"lazy\" allowfullscreen allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture\"></iframe></div>\n<p class=\"source-line\">Source : <a href=\"https://lolesports.com\" rel=\"nofollow noopener\" target=\"_blank\">Lolesports</a> — données officielles du match.</p>",
+  "related": [
+    {
+      "slug": "planning",
+      "anchor": "planning des Worlds"
+    },
+    {
+      "slug": "classement",
+      "anchor": "classement des Worlds"
+    },
+    {
+      "slug": "resultats",
+      "anchor": "résultats en direct"
+    },
+    {
+      "slug": "blog",
+      "anchor": "tous les résumés"
+    }
+  ],
+  "date_modified": "2026-11-15",
+  "date_published": "2026-11-15"
+}

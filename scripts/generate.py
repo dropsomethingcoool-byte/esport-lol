@@ -612,6 +612,16 @@ def build_robots():
 
 
 def build_htaccess():
+    # Redirections 301 des recaps consolidés (générées par _consolidate_recaps.py)
+    recap_rules = ""
+    rr = os.path.join(ROOT, "data", "recap_redirects.json")
+    if os.path.exists(rr):
+        try:
+            for src, dst in json.load(open(rr, encoding="utf-8")):
+                recap_rules += f"RewriteRule ^{re.escape(src)}/?$ /{dst}/ [L,R=301]\n"
+        except Exception:
+            recap_rules = ""
+
     content = (
         "RewriteEngine On\n"
         "\n"
@@ -622,7 +632,8 @@ def build_htaccess():
         "RewriteRule ^ https://esport-lol.com%{REQUEST_URI} [L,R=301]\n"
         "\n"
         "# Redirections permanentes (anciennes URLs)\n"
-        "RewriteRule ^paris(/.*)?$ /parier-worlds-lol/ [L,R=301]\n"
+        "RewriteRule ^paris(/.*)?$ /parier-worlds-lol/ [L,R=301]\n" +
+        recap_rules +
         "\n"
         "# Fichiers racine : slash final -> sans slash (évite les 404 des crawlers)\n"
         "RewriteRule ^([^/]+\\.[A-Za-z0-9]+)/$ /$1 [L,R=301]\n"

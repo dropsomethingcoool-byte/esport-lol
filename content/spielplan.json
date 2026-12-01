@@ -3,12 +3,12 @@
   "lang": "de",
   "type": "hub",
   "silo": "spielplan",
-  "title": "Spielplan — Worlds League of Legends",
-  "meta_title": "Worlds 2026: Bracket & Spielplan der K.o.-Phase | esport-lol",
-  "meta_description": "Der komplette Worlds 2026 Bracket: Viertelfinale, Halbfinale und Finale der K.o.-Phase mit Terminen, Uhrzeiten und Teams.",
-  "h1": "Der Worlds 2026 Bracket: Spielplan der K.o.-Phase",
-  "intro": "<p class=\"lead\">Der <strong>K.o.-Baum der Worlds 2026</strong>: das Bracket der <strong>K.o.-Phase</strong> mit Viertelfinale, Halbfinale und Finale (deutsche Zeit).</p>",
-  "body": "<p>Der <strong>Swiss Stage ist beendet</strong>: Die acht qualifizierten Teams stehen fest. Es folgt der <strong>K.o.-Baum</strong> mit vier <strong>Viertelfinals</strong>, zwei <strong>Halbfinals</strong> und dem <strong>Finale</strong> – alle im <strong>Best-of-Five</strong>.</p>\n<div id=\"live-matches\" class=\"match-list\"></div>\n<p>Gespielt wird in <strong>Allen (Texas)</strong>, Anstoß um <strong>23 Uhr deutscher Zeit</strong> (das Finale um 20 Uhr).</p>\n<h2>Viertelfinale – 3. bis 6. November</h2>\n<p>Die vier <strong>Viertelfinals</strong>: <strong>Top Esports – Invictus Gaming</strong> (Di. 3. Nov.), <strong>Gen.G – LYON</strong> (Mi. 4. Nov.), <strong>Dplus KIA – Bilibili Gaming</strong> (Do. 5. Nov.) und <strong>T1 – Karmine Corp</strong> (Fr. 6. Nov.).</p>\n<p>Jeder Sieger zieht ins <strong>Halbfinale</strong> ein (7. und 8. November). Alle Teams findest du in der <a href=\"/de/teams/\">Teamübersicht</a>.</p>\n<h2>Halbfinale und Finale</h2>\n<p>Die <strong>Halbfinals</strong> finden am <strong>7. und 8. November</strong> statt; die beiden Sieger stehen im Finale.</p>\n<p>Das <strong>Finale der Worlds 2026</strong> steigt am <strong>Samstag, 14. November</strong>. Alle Ergebnisse findest du im <a href=\"/de/ergebnisse/\">Ergebnisbereich</a>.</p>\n<h2>Der Swiss Stage ist beendet</h2>\n<p>Der <strong>Swiss Stage</strong> (23. bis 31. Oktober) hat die acht Finalisten bestimmt. Details zu Bilanzen und Ausscheiden in der <a href=\"/de/tabelle/\">Tabelle</a>.</p>\n<p>Der <strong>Play-in</strong> ist ebenfalls abgeschlossen.</p>\n<p><a class=\"pill\" href=\"/de/ergebnisse/\">Ergebnisse ansehen <span class=\"arrow\">→</span></a><a class=\"pill\" href=\"/de/tabelle/\">Tabelle ansehen <span class=\"arrow\">→</span></a></p>\n",
+  "title": "Spielplan — Worlds 2026 Ergebnisse der K.o.-Phase",
+  "meta_title": "Worlds 2026: Bracket & Ergebnisse der K.o.-Phase | esport-lol",
+  "meta_description": "Der komplette Bracket der Worlds 2026: Viertelfinale, Halbfinale und Finale mit allen Ergebnissen. Bilibili Gaming Weltmeister.",
+  "h1": "Der Worlds 2026 Bracket: Ergebnisse der K.o.-Phase",
+  "intro": "<p class=\"lead\">Der <strong>Bracket der Worlds 2026</strong>: Viertelfinale, Halbfinale und Finale mit allen Ergebnissen.</p>",
+  "body": "<p>Die <strong>Worlds 2026</strong> sind beendet. Hier der komplette <strong>K.o.-Baum</strong>: Viertelfinale, Halbfinale und Finale mit allen Ergebnissen.</p>\n<h2>Der Worlds 2026 Bracket: Ergebnisse der K.o.-Phase</h2>\n<p>Die <strong>Swiss Stage</strong> qualifizierte acht Teams für die K.o.-Phase, gespielt im <strong>Best-of-five</strong> in Allen (Texas).</p>\n<h2>Viertelfinale – 3. bis 6. November</h2>\n<p>Die vier <strong>Viertelfinals</strong>:</p>\n<ul>\n<li><strong>Bilibili Gaming</strong> 3:0 Dplus KIA (Do. 5. Nov.)</li>\n<li><strong>T1</strong> 3:1 Karmine Corp (Fr. 6. Nov.)</li>\n<li><strong>Invictus Gaming</strong> 3:1 Top Esports (Di. 3. Nov.)</li>\n<li><strong>Gen.G Esports</strong> 3:0 Lyon (Mi. 4. Nov.)</li>\n</ul>\n<h2>Halbfinale und Finale</h2>\n<p>Im Halbfinale bezwang <strong>Bilibili Gaming</strong> T1 mit 3:1, während <strong>Gen.G Esports</strong> Invictus Gaming 3:0 schlug.</p>\n<p>Im Finale am 14. November schlug <strong>Bilibili Gaming</strong> Gen.G mit 3:1 und wurde Weltmeister.</p>\n<h2>Swiss Stage und Play-in</h2>\n<p>Die <strong>Swiss Stage</strong> (23. bis 31. Oktober) qualifizierte acht Teams. Details in der <a href=\"/de/tabelle/\">Tabelle</a>.</p>\n<p>Das <strong>Play-in</strong> ist ebenfalls abgeschlossen: Ergebnisse auf der <a href=\"/de/ergebnisse/\">Ergebnisseite</a>.</p>\n<p><a class=\"pill\" href=\"/de/ergebnisse/\">Ergebnisse ansehen <span class=\"arrow\">→</span></a><a class=\"pill\" href=\"/de/tabelle/\">Tabelle ansehen <span class=\"arrow\">→</span></a></p>",
   "related": [
     {
       "slug": "ergebnisse",
@@ -23,6 +23,6 @@
       "anchor": "Teams der Worlds"
     }
   ],
-  "date_modified": "2026-11-02",
+  "date_modified": "2026-11-16",
   "date_published": "2026-10-28"
 }

@@ -1,26 +1,64 @@
 {
   "pages": [
     {
-      "slug": "joueur-corejj",
-      "label": "CoreJJ",
-      "keyword": "CoreJJ",
-      "role": "Support",
-      "country": "Corée du Sud",
-      "team": "Team Liquid",
-      "team_slug": "equipe-team-liquid",
-      "photo": "/assets/img/players/corejj.webp",
-      "facts": "Support de Team Liquid, champion du monde 2017 avec Samsung Galaxy. L'un des cerveaux les plus respectés du circuit."
+      "slug": "guide-thresh",
+      "label": "Guide Thresh LoL : runes, builds et gameplay",
+      "keyword": "guide thresh",
+      "category": "guides-champions"
     },
     {
-      "slug": "joueur-brokenblade",
-      "label": "BrokenBlade",
-      "keyword": "BrokenBlade",
-      "role": "Toplane",
-      "country": "Allemagne",
-      "team": "G2 Esports",
-      "team_slug": "equipe-g2-esports",
-      "photo": "/assets/img/players/brokenblade.webp",
-      "facts": "Toplaner de G2 Esports, l'un des toplaners les plus polyvalents d'Europe. Réputé pour sa large gamme de champions."
+      "slug": "guide-zed",
+      "label": "Guide Zed LoL : runes, builds et gameplay",
+      "keyword": "guide zed",
+      "category": "guides-champions"
+    },
+    {
+      "slug": "comment-farmer-lol",
+      "label": "Comment bien farmer sur LoL",
+      "keyword": "comment farmer lol",
+      "category": "gameplay"
+    },
+    {
+      "slug": "vision-wards-lol",
+      "label": "Wards et vision sur LoL : le guide complet",
+      "keyword": "wards vision lol",
+      "category": "gameplay"
+    },
+    {
+      "slug": "split-push-lol",
+      "label": "Split push LoL : le guide complet",
+      "keyword": "split push lol",
+      "category": "gameplay"
+    },
+    {
+      "slug": "aram-league-of-legends",
+      "label": "ARAM League of Legends : le guide",
+      "keyword": "aram league of legends",
+      "category": "modes"
+    },
+    {
+      "slug": "rotation-champions-gratuits",
+      "label": "Rotation des champions gratuits LoL",
+      "keyword": "champions gratuits lol rotation",
+      "category": "modes"
+    },
+    {
+      "slug": "meilleurs-champions-debutant",
+      "label": "Meilleurs champions pour débuter LoL",
+      "keyword": "meilleurs champions pour débuter lol",
+      "category": "guides-roles"
+    },
+    {
+      "slug": "premier-sang-lol",
+      "label": "Premier sang LoL : l'importance du first blood",
+      "keyword": "first blood lol premier sang",
+      "category": "gameplay"
+    },
+    {
+      "slug": "objectifs-lol",
+      "label": "Objectifs LoL : dragons, Héraut et Baron",
+      "keyword": "objectifs lol dragon baron",
+      "category": "gameplay"
     }
   ]
 }

@@ -59,6 +59,14 @@ def published_match_ids(lang=None):
                 ids.add(d["match_id"])
         except Exception:
             pass
+    # matchs consolidés dans des hubs de phase (recaps swiss/play-in supprimés)
+    # -> ne pas régénérer de recaps individuels pour eux.
+    cid = os.path.join(ROOT, "data", "consolidated_match_ids.json")
+    if os.path.exists(cid):
+        try:
+            ids.update(json.load(open(cid, encoding="utf-8")))
+        except Exception:
+            pass
     return ids
 
 
